@@ -20,20 +20,19 @@ AddDefaultCharset UTF-8
   RewriteEngine On
   RewriteBase /
 
-  # (1) Forçar HTTPS — descomente DEPOIS de ativar o SSL grátis na Hostinger
-  # RewriteCond %{HTTPS} off
-  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # (1) HTTP → HTTPS: a CDN da Hostinger já redireciona (não repetir aqui, evita loop atrás da CDN)
 
-  # (2) Opcional: remover o "www" (escolha UMA versão do domínio)
-  # RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
-  # RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+  # (2) Uma versão só do domínio: www → sem www (evita conteúdo duplicado no Google)
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 
-  # (3) SPA: qualquer rota que não seja arquivo real volta para o index.html
-  RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+  # (3) Arquivos de pacote/deploy nunca são servidos
+  RewriteRule \.(zip|tar|gz|7z|rar|sql|bak|log|env)$ - [F,NC]
 </IfModule>
+
+# Site de página única: endereço inexistente mostra a página inicial,
+# mas com status 404 (assim o Google não indexa páginas fantasmas)
+ErrorDocument 404 /index.html
 
 # ---------- Compressão (LiteSpeed da Hostinger também faz Brotli sozinho) ----------
 <IfModule mod_deflate.c>
@@ -65,6 +64,6 @@ AddDefaultCharset UTF-8
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self'; frame-src https://www.google.com https://maps.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
-  # HSTS — descomente só depois que o HTTPS estiver funcionando
-  # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  # HSTS: HTTPS confirmado funcionando em 20/12/2026 (navegador passa a usar só HTTPS)
+  Header always set Strict-Transport-Security "max-age=31536000"
 </IfModule>
