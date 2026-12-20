@@ -153,11 +153,11 @@ export function Ritual() {
 
             <div className="relative mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <ButtonLink
-                href={whatsappLink('Olá! Vim pelo site e gostaria de saber quais produtos vocês têm disponíveis.')}
+                href={whatsappLink('Olá! Vim pelo site e quero comprar um produto. Quais vocês têm disponíveis?')}
                 external
                 icon={<WhatsAppIcon />}
               >
-                Tirar dúvidas no WhatsApp
+                Comprar pelo WhatsApp
               </ButtonLink>
               <p className="text-xs text-muted">Toque numa foto para ampliar.</p>
             </div>

@@ -124,12 +124,6 @@ export function About() {
               </div>
             ))}
           </dl>
-
-          <Reveal delay={0.1}>
-            <p className="mt-8 font-display text-3xl tracking-wide text-paper sm:text-4xl">
-              “{site.tagline}” <span className="text-lg text-brand">— {site.owner.name}</span>
-            </p>
-          </Reveal>
         </div>
       </div>
     </section>

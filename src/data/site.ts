@@ -242,7 +242,7 @@ export const site = {
     produtos: {
       eyebrow: 'Produtos',
       title: 'Leve o cuidado para casa',
-      text: 'Fotos reais dos produtos que temos na barbearia: pomadas, óleos, balms e shampoo para manter o corte e a barba alinhados em casa. Ficou com dúvida? Chama a gente direto no WhatsApp.',
+      text: 'Fotos reais dos produtos que temos na barbearia: pomadas, óleos, balms e shampoo para manter o corte e a barba alinhados em casa. Gostou de algum? Compre direto pelo WhatsApp.',
     },
   },
 

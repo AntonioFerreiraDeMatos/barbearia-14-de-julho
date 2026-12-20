@@ -22,10 +22,10 @@ export function Contact() {
           eyebrow="Como chegar"
           title={
             <>
-              Vem viver essa <em>experiência</em>
+              Te esperamos <em>aqui</em>
             </>
           }
-          description={`Nossa barbearia fica na ${site.address.street}, no ${site.address.neighborhood}, em ${site.address.city}-${site.address.state}. Agende online, chame no WhatsApp ou venha direto.`}
+          description="Agende online, chame no WhatsApp ou venha direto. O mapa abaixo mostra o caminho."
         />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-[1fr_1.15fr]">
