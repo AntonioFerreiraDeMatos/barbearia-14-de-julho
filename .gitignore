@@ -1,0 +1,27 @@
+# dependências e build
+node_modules
+dist
+dist-ssr
+*.local
+
+# imagens geradas automaticamente (recriadas no npm run dev/build)
+public/images/_gen
+
+# ambiente
+.env
+.env.*
+!.env.example
+
+# logs / editor / SO
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+lighthouse-*.html
+dist-ssr
+
+# pacote de deploy
+site.zip

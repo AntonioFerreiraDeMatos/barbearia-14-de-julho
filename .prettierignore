@@ -1,0 +1,5 @@
+dist
+node_modules
+public/images/_gen
+src/data/images.generated.json
+package-lock.json

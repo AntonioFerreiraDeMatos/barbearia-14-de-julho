@@ -1,0 +1,500 @@
+@import 'tailwindcss';
+
+/* fx: efeitos caros (desfoque de fundo etc.) só em computador com mouse.
+   Uso: class="bg-ink/90 fx:bg-ink/70 fx:backdrop-blur-xl" */
+@custom-variant fx (@media (min-width: 64rem) and (hover: hover) and (pointer: fine));
+
+/* =============================================================================
+   TEMA — Barbearia 14 de Julho
+   Preto profundo + amarelo da marca + neon. Altere as cores aqui.
+   ============================================================================= */
+@theme {
+  --color-brand: #fcc80c; /* amarelo da marca (ajustado sozinho ao logo no build) */
+  --color-neon: #ffde3a; /* brilho/neon */
+  --color-amber: #f0a800; /* fim dos gradientes */
+  --color-ink: #0a0a0a; /* fundo */
+  --color-ink-2: #141414;
+  --color-ink-3: #1c1c1c;
+  --color-ink-4: #262626;
+  --color-paper: #f5f5f0; /* texto */
+  --color-muted: #a8a8a0; /* texto secundário (contraste 8:1 no fundo) */
+  --color-brick: #b3261e; /* detalhe de apoio — só decorativo */
+  --color-whats: #25d366;
+
+  --font-display: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-marquee-reverse: marquee 44s linear infinite reverse;
+  --animate-pulse-ring: pulse-ring 2.4s var(--ease-expo) infinite;
+  --animate-pole: pole 1.6s linear infinite;
+  --animate-float-slow: float-slow 14s ease-in-out infinite;
+  --animate-scan: scan 7s linear infinite;
+  --animate-shine: shine 3.5s ease-in-out infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+  @keyframes pulse-ring {
+    0% {
+      transform: scale(1);
+      opacity: 0.55;
+    }
+    80%,
+    100% {
+      transform: scale(1.9);
+      opacity: 0;
+    }
+  }
+  @keyframes pole {
+    to {
+      transform: translate3d(0, 56px, 0);
+    }
+  }
+  @keyframes float-slow {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(4%, -6%, 0) scale(1.08);
+    }
+  }
+  @keyframes scan {
+    from {
+      transform: translateY(-100%);
+    }
+    to {
+      transform: translateY(100vh);
+    }
+  }
+  @keyframes shine {
+    0%,
+    60% {
+      transform: translateX(-120%) skewX(-20deg);
+    }
+    100% {
+      transform: translateX(220%) skewX(-20deg);
+    }
+  }
+}
+
+/* Ângulo animável para as bordas em conic-gradient */
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes spin-angle {
+  to {
+    --angle: 360deg;
+  }
+}
+
+/* =============================================================================
+   BASE
+   ============================================================================= */
+
+/* Títulos no estilo Apple: Inter em negrito, com entrelinha e espaçamento mais justos */
+.font-display {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+@layer base {
+  html {
+    background: var(--color-ink);
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-ink font-sans text-paper antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+  ::selection {
+    background: var(--color-brand);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-neon);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+  img,
+  video {
+    max-width: 100%;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Seções abaixo da dobra: o navegador pula layout/pintura até chegarem perto da tela.
+   "auto" lembra o tamanho real depois da primeira vez. */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1100px;
+}
+/* durante a navegação pelo menu: altura real de todas as seções (posição exata) */
+.cv-off .cv-auto {
+  content-visibility: visible;
+}
+/* Faixas do marquee: animação infinita; fora da tela o navegador deixa de pintá-las */
+.cv-marquee {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
+}
+
+/* Ícone de tesoura (Lucide "scissors") como máscara CSS: herda a cor do texto (currentColor) */
+@utility icon-scissors {
+  display: inline-block;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask: var(--icon-scissors) center / contain no-repeat;
+  mask: var(--icon-scissors) center / contain no-repeat;
+  --icon-scissors: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='6' cy='6' r='3'/%3E%3Cpath d='M8.12 8.12 12 12M20 4 8.12 15.88M14.8 14.8 20 20'/%3E%3Ccircle cx='6' cy='18' r='3'/%3E%3C/svg%3E");
+}
+
+/* Lenis (rolagem suave) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+/* =============================================================================
+   UTILITÁRIOS DO TEMA
+   ============================================================================= */
+
+/* Vidro fosco.
+   O desfoque de fundo (backdrop-filter) é refeito a cada quadro enquanto a página rola por
+   baixo dele — com ~30 cartões "glass" isso pesava muito no celular. Lá usamos um fundo um
+   pouco mais opaco (visualmente quase igual sobre o preto do site); o desfoque real fica
+   só em computador com mouse. */
+@utility glass {
+  background: linear-gradient(180deg, rgb(28 28 28 / 0.9), rgb(16 16 16 / 0.84));
+  border: 1px solid rgb(255 255 255 / 0.08);
+  @media (min-width: 64rem) and (hover: hover) and (pointer: fine) {
+    background: linear-gradient(180deg, rgb(28 28 28 / 0.72), rgb(16 16 16 / 0.6));
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+  }
+}
+
+/* Texto com gradiente amarelo → âmbar */
+@utility text-gradient {
+  background: linear-gradient(100deg, var(--color-neon) 0%, var(--color-brand) 45%, var(--color-amber) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Brilho neon em títulos */
+@utility glow-text {
+  text-shadow:
+    0 0 18px rgb(255 222 58 / 0.35),
+    0 0 42px rgb(252 200 12 / 0.18);
+}
+
+/* Contorno vazado (texto decorativo gigante) */
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(252 200 12 / 0.35);
+}
+
+/* Grade sutil de fundo */
+@utility bg-grid {
+  background-image:
+    linear-gradient(rgb(252 200 12 / 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(252 200 12 / 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Padrão xadrez (referência à parede de fotos da barbearia) */
+@utility bg-checker {
+  background-image: conic-gradient(
+    rgb(245 245 240 / 0.9) 25%,
+    transparent 0 50%,
+    rgb(245 245 240 / 0.9) 0 75%,
+    transparent 0
+  );
+  background-size: 48px 48px;
+}
+
+/* Tijolinho aparente (referência à parede de tijolos) */
+@utility bg-bricks {
+  background-image:
+    linear-gradient(rgb(10 10 10 / 0.9) 2px, transparent 2px),
+    linear-gradient(90deg, rgb(10 10 10 / 0.9) 2px, transparent 2px),
+    linear-gradient(90deg, rgb(10 10 10 / 0.9) 2px, transparent 2px);
+  background-size:
+    64px 28px,
+    64px 56px,
+    64px 56px;
+  background-position:
+    0 0,
+    0 0,
+    32px 28px;
+}
+
+/* Linhas de varredura bem discretas */
+@utility scanlines {
+  background-image: repeating-linear-gradient(0deg, rgb(255 255 255 / 0.025) 0 1px, transparent 1px 3px);
+}
+
+/* Borda com gradiente animado (conic-gradient girando) */
+@utility neon-border {
+  position: relative;
+  isolation: isolate;
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1.5px;
+    background: conic-gradient(
+      from var(--angle),
+      transparent 0deg 220deg,
+      var(--color-neon) 280deg,
+      var(--color-brand) 320deg,
+      transparent 360deg
+    );
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    --angle: 210deg;
+    animation: spin-angle 5s linear infinite paused;
+    pointer-events: none;
+    z-index: 1;
+  }
+  /* gira só no hover: animar variável CSS repinta a cada quadro (custa CPU) */
+  &:hover::before {
+    animation-play-state: running;
+  }
+}
+
+/* Faixa listrada do poste de barbeiro */
+@utility barber-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-brand) 0 10px,
+    var(--color-ink) 10px 20px,
+    var(--color-paper) 20px 28px,
+    var(--color-ink) 28px 38px
+  );
+  background-size: 100% 56px;
+}
+
+/* Brilho que atravessa botões */
+@utility shine {
+  position: relative;
+  overflow: hidden;
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: 40%;
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.55), transparent);
+    animation: var(--animate-shine);
+    pointer-events: none;
+  }
+}
+
+@utility mask-fade-b {
+  mask-image: linear-gradient(to bottom, #000 60%, transparent);
+}
+@utility mask-radial {
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* =============================================================================
+   LOADER DE ENTRADA (CSS puro — aparece com o HTML, sem esperar o JavaScript)
+   O /boot.js adiciona .no-intro no <html> em visitas repetidas.
+   ============================================================================= */
+:root {
+  /* o conteúdo do topo entra junto com a saída do loader (antes: 1.05s → CTAs só em ~2,5s) */
+  --intro: 0.65s;
+}
+.no-intro {
+  --intro: 0.1s;
+}
+#boot {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  background: var(--color-ink);
+  animation: boot-out 0.5s cubic-bezier(0.76, 0, 0.24, 1) 0.6s forwards;
+}
+.no-intro #boot {
+  display: none;
+}
+#boot .boot-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+#boot .boot-logo {
+  position: relative;
+  animation: boot-logo 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+#boot .boot-logo::before {
+  content: '';
+  position: absolute;
+  inset: -40px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(255 222 58 / 0.3), transparent 65%);
+}
+#boot .boot-bar {
+  width: 176px;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 9px;
+  background: rgb(255 255 255 / 0.1);
+}
+#boot .boot-bar span {
+  display: block;
+  height: 100%;
+  transform-origin: left;
+  background: linear-gradient(90deg, var(--color-neon), var(--color-brand), var(--color-amber));
+  box-shadow: 0 0 12px var(--color-neon);
+  animation: boot-bar 0.6s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+@keyframes boot-out {
+  to {
+    clip-path: inset(0 0 100% 0);
+    visibility: hidden;
+  }
+}
+@keyframes boot-logo {
+  from {
+    transform: scale(0.6) rotate(-90deg);
+    opacity: 0;
+  }
+}
+@keyframes boot-bar {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Entrada do topo. intro-word só move (sem opacidade) → o texto já conta para o LCP */
+.intro-word {
+  display: inline-block;
+  animation: intro-word 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--intro) + var(--d, 0s));
+}
+.intro-fade {
+  animation: intro-fade 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--intro) + var(--d, 0s));
+}
+.intro-zoom {
+  animation: intro-zoom 1.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--intro) + var(--d, 0s));
+}
+/* só transform: animar text-shadow forçaria layout a cada quadro */
+@keyframes intro-word {
+  from {
+    transform: translateY(0.5em) skewY(7deg);
+  }
+}
+@keyframes intro-fade {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@keyframes intro-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+}
+
+/* =============================================================================
+   ACESSIBILIDADE — quem pede menos movimento recebe menos movimento
+   ============================================================================= */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Faixa de cortes (marquee): é decorativa, então continua andando mesmo com "reduzir movimento"
+   ligado no aparelho. O restante do site continua respeitando essa opção. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation-duration: 38s !important;
+    animation-iteration-count: infinite !important;
+  }
+  .animate-marquee-reverse {
+    animation-duration: 44s !important;
+    animation-iteration-count: infinite !important;
+  }
+}
+
+/* Barra de ações do celular some enquanto o menu está aberto (o menu já tem Agendar/WhatsApp) */
+html[data-menu='open'] .quick-bar {
+  display: none;
+}
+
+/* Menu mobile em CSS puro (não depende do motion). Com "reduzir movimento", termina no estado final. */
+.menu-panel {
+  animation: menu-reveal 0.6s var(--ease-expo) both;
+}
+.menu-item {
+  animation: menu-item-in 0.5s var(--ease-expo) both;
+}
+.menu-fade {
+  animation: menu-fade-in 0.5s var(--ease-expo) 0.5s both;
+}
+@keyframes menu-reveal {
+  from {
+    clip-path: circle(0% at calc(100% - 44px) 44px);
+  }
+  to {
+    clip-path: circle(150% at calc(100% - 44px) 44px);
+  }
+}
+@keyframes menu-item-in {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+}
+@keyframes menu-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
