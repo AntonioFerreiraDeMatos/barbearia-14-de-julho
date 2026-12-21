@@ -12,11 +12,11 @@
 
 /** Categorias da galeria de cortes. O prefixo do arquivo define a categoria: degrade-01.jpg → degrade */
 export const cutCategories = [
-  { id: 'degrade', label: 'Degradê' },
+  { id: 'degrade', label: 'Degradê navalhado' },
   { id: 'social', label: 'Social' },
   { id: 'barba', label: 'Barba' },
   { id: 'infantil', label: 'Infantil' },
-  { id: 'navalhado', label: 'Navalhado' },
+  { id: 'navalhado', label: 'Afro Freestyle' },
   { id: 'pigmentacao', label: 'Pigmentação' },
 ] as const
 
