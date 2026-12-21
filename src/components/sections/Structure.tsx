@@ -34,10 +34,10 @@ export function Structure() {
           eyebrow="Nossa estrutura"
           title={
             <>
-              Um espaço com a <em>nossa cara</em>
+              Um espaço agradável, <em>confortável</em>
             </>
           }
-          description="Parede amarela, tijolinho aparente, a parede xadrez com os selos 14 de Julho, tambores amarelos e espelhos grandes. Arraste para fazer o tour."
+          description="Para receber você e sua família. Mesa para jogar xadrez ou dama enquanto espera seu atendimento."
         />
 
         <Reveal delay={0.1} className="mt-14">
