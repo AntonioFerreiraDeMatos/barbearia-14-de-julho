@@ -98,7 +98,7 @@ export const services: Service[] = [
     id: 'luzes',
     icon: 'palette',
     title: 'Luzes',
-    description: 'Mechas e luzes no seu estilo. O valor depende do cabelo e do resultado desejado.',
+    description: 'Mechas e luzes no seu estilo.',
     items: [{ name: 'Luzes', price: null, priceNote: 'A combinar' }],
   },
   // Produtos ficam só na seção própria (fotos reais + dúvidas no WhatsApp), não aqui
