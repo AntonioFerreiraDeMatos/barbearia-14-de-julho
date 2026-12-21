@@ -263,7 +263,7 @@ export async function optimizeImages({ quiet = false } = {}) {
   const heroKey =
     Object.keys(manifest.images).find((k) => k.startsWith('hero/') && k.includes('horizontal')) ??
     Object.keys(manifest.images).find((k) => k.startsWith('hero/'))
-  const ogSig = JSON.stringify([manifest.images[heroKey]?.sig, manifest.images['logo/logo']?.sig, 'v2'])
+  const ogSig = JSON.stringify([manifest.images[heroKey]?.sig, manifest.images['logo/logo']?.sig, 'v3'])
   if (prev.ogSig !== ogSig || !existsSync(ogOut)) {
     await buildOgImage(ogOut, heroKey, manifest)
     encoded++
@@ -309,7 +309,9 @@ async function buildOgImage(out, heroKey, manifest) {
   const textX = logoFile ? 520 : 90
   if (logoFile) {
     const logo = await sharp(logoFile)
-      .resize(380, 380, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
+      .resize(380, 380, { fit: 'cover' })
+      // logo redondo (pedido do cliente)
+      .composite([{ input: Buffer.from('<svg width="380" height="380"><circle cx="190" cy="190" r="190"/></svg>'), blend: 'dest-in' }])
       .png()
       .toBuffer()
     layers.push({ input: logo, top: 125, left: 90 })
@@ -322,7 +324,7 @@ async function buildOgImage(out, heroKey, manifest) {
     </style>
     <text x="${textX}" y="250" class="t" font-size="64">BARBEARIA</text>
     <text x="${textX}" y="350" class="t y" font-size="110">14 DE JULHO</text>
-    <text x="${textX}" y="415" class="s" font-size="34">Experiência, cuidado e estilo</text>
+    <text x="${textX}" y="415" class="s" font-size="30">Experiência, cuidado, estilo e autoestima</text>
     <text x="${textX}" y="475" class="s" font-size="26">Caucaia - CE  •  ★ 5,0 no Google</text>
   </svg>`
   layers.push({ input: Buffer.from(text) })

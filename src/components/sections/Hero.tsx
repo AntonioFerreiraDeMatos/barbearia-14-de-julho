@@ -81,7 +81,7 @@ export function Hero() {
             >
               {site.name} · {site.address.city}-{site.address.state}
             </span>
-            <span className="mt-3 block font-display text-[3.6rem] leading-[0.88] tracking-wide text-paper sm:text-8xl xl:text-[8.5rem]">
+            <span className="mt-3 block font-display text-[3.1rem] leading-[0.9] tracking-wide text-paper sm:text-7xl xl:text-[7.25rem]">
               {words.map((w, i) => (
                 <span key={i}>
                   <span
@@ -97,9 +97,9 @@ export function Hero() {
           </h1>
 
           <p className="mt-4 max-w-xl text-[0.95rem] leading-relaxed text-muted sm:mt-6 sm:text-lg">
-            Barbearia no {site.address.neighborhood}, em {site.address.city}-{site.address.state}: corte masculino,
-            degradê, barba com toalha quente, barboterapia e corte infantil. Atendimento sem pressa, com o capricho que
-            você merece.
+            Barbearia no {site.address.neighborhood}, em {site.address.city}-{site.address.state}. Oferecemos um
+            atendimento de excelência em um ambiente familiar, acolhedor e confortável, pensado para cuidar do seu
+            visual e do seu estilo, elevar a sua autoestima e proporcionar uma experiência única.
           </p>
 
           <div className="intro-fade mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap" style={d(0.35)}>

@@ -20,7 +20,10 @@ export function Logo({ size = 48, className, priority = false, decorative = fals
 
   if (entry) {
     return (
-      <picture className={cn('block shrink-0', className)} style={{ width: size, height: size }}>
+      <picture
+        className={cn('block shrink-0 overflow-hidden rounded-full ring-1 ring-brand/40', className)}
+        style={{ width: size, height: size }}
+      >
         {entry.srcset.webp && <source type="image/webp" srcSet={entry.srcset.webp} sizes={`${size}px`} />}
         <img
           src={entry.src}
@@ -31,7 +34,7 @@ export function Logo({ size = 48, className, priority = false, decorative = fals
           alt={decorative ? '' : site.name}
           loading={priority ? 'eager' : 'lazy'}
           decoding="async"
-          className="h-full w-full object-contain"
+          className="h-full w-full scale-[1.04] rounded-full object-cover"
         />
       </picture>
     )

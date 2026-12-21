@@ -86,13 +86,13 @@ export function Services() {
         <div className="relative">
           <SectionHeading
             id="servicos-title"
-            eyebrow="Serviços e preços"
+            eyebrow="Serviços e valores"
             title={
               <>
                 Do clássico ao <em>moderno</em>
               </>
             }
-            description="Corte masculino, degradê, barba, sobrancelha, limpeza facial e muito mais, com preço justo e acabamento de respeito. Confira os valores da nossa barbearia em Caucaia e agende em poucos cliques."
+            description="Atendimento adulto e infantil, com cortes variados que combinam com o seu estilo, além de barba, limpeza facial e muito mais. Confira os serviços e valores e agende já o seu atendimento."
           />
           <BarberPole className="absolute right-0 top-0 hidden xl:flex" />
           <BarberPole className="absolute left-0 top-0 hidden xl:flex" />
