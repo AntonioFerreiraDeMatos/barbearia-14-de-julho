@@ -263,7 +263,7 @@ export async function optimizeImages({ quiet = false } = {}) {
   const heroKey =
     Object.keys(manifest.images).find((k) => k.startsWith('hero/') && k.includes('horizontal')) ??
     Object.keys(manifest.images).find((k) => k.startsWith('hero/'))
-  const ogSig = JSON.stringify([manifest.images[heroKey]?.sig, manifest.images['logo/logo']?.sig, 'v3'])
+  const ogSig = JSON.stringify([manifest.images[heroKey]?.sig, manifest.images['logo/logo']?.sig, 'v4'])
   if (prev.ogSig !== ogSig || !existsSync(ogOut)) {
     await buildOgImage(ogOut, heroKey, manifest)
     encoded++
@@ -324,7 +324,7 @@ async function buildOgImage(out, heroKey, manifest) {
     </style>
     <text x="${textX}" y="250" class="t" font-size="64">BARBEARIA</text>
     <text x="${textX}" y="350" class="t y" font-size="110">14 DE JULHO</text>
-    <text x="${textX}" y="415" class="s" font-size="30">Experiência, cuidado, estilo e autoestima</text>
+    <text x="${textX}" y="415" class="s" font-size="27">Experiência, cuidado do seu estilo e autoestima</text>
     <text x="${textX}" y="475" class="s" font-size="26">Caucaia - CE  •  ★ 5,0 no Google</text>
   </svg>`
   layers.push({ input: Buffer.from(text) })

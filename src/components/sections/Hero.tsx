@@ -97,9 +97,9 @@ export function Hero() {
           </h1>
 
           <p className="mt-4 max-w-xl text-[0.95rem] leading-relaxed text-muted sm:mt-6 sm:text-lg">
-            Barbearia no {site.address.neighborhood}, em {site.address.city}-{site.address.state}. Oferecemos um
-            atendimento de excelência em um ambiente familiar, acolhedor e confortável, pensado para cuidar do seu
-            visual e do seu estilo, elevar a sua autoestima e proporcionar uma experiência única.
+            Barbearia no {site.address.neighborhood}, {site.address.city}, oferece um excelente atendimento em um
+            ambiente familiar, super agradável e confortável, para cuidar do seu visual e estilo, elevando sua
+            autoestima e te proporcionando uma excelente experiência.
           </p>
 
           <div className="intro-fade mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap" style={d(0.35)}>
