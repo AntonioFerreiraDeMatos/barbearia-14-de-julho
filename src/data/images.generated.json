@@ -265,16 +265,16 @@
       "src": "/images/_gen/infantil/infantil-07-800-747f4f15.webp"
     },
     "equipe/george": {
-      "w": 1150,
-      "h": 1438,
-      "sig": "148200-1797776726550",
-      "blur": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAADQBQCdASoYAB4APwF0rlKrJqOiqAqpYCAJZgCxHsjv/gXiUuWSIWQorJS+zoC+AVbnxvYU0LdMAP7v0CLGxDf63a1EFsnW8stZRY51LGctvaY52DB6e4j1xX7CnkuwnFHFhl3m5FVUeD1+2jEjdkI2+Hx83ZgsFv3i8qRGzbNoL9yJiq4y9LA3zN658+J3lN0pzU3mJrqaazUUWAwrU6z+ZqgJUCtRuv5lcok9D5/5ygemqTtJPOvel/C7OnO9XNsB/Ozw3n4AAA==",
+      "w": 913,
+      "h": 1280,
+      "sig": "132684-1797892889098",
+      "blur": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAAAwBwCdASoYACIAPwFsrU+rJiQiKqwBYCAJbACdM5NFKEB5Zgivi6tyiG6+3UvFTk5hxyEQe3on8RxAdmkfaMtdQMAA/sOg1lGwa/0f81Z3hlVPEbJxVtL+qE3upxWNSlLfLqx+8MXbxD4Nkezf2xEQtFIL9+SSAwtSZXOkT1OlhTJMuJGv2VKjipHrwRBlGhnVx135kB1t52A8o4BkRJO0M1zN6HKxqd1IYG2cq7yhdL0ek628R3Z5Gncb5w4nvCTVic0wFtbRZCFeyiX6hYq4iBImfZYK7HcPZoWuEos4qu3M2H+YGj9LsadFnXwQRFtbvLtQSDHdCHX2C3WRX9lyYY/U6kdNo/NwwT+SKfzBN1TOVE4iBGpz2Gkf4KviF7d5Sry6RBqfIPtCL1UAAA==",
       "srcset": {
-        "avif": "/images/_gen/equipe/george-480-a9d6a215.avif 480w, /images/_gen/equipe/george-800-a9d6a215.avif 800w, /images/_gen/equipe/george-1150-a9d6a215.avif 1150w",
-        "webp": "/images/_gen/equipe/george-480-a9d6a215.webp 480w, /images/_gen/equipe/george-800-a9d6a215.webp 800w, /images/_gen/equipe/george-1150-a9d6a215.webp 1150w",
+        "avif": "/images/_gen/equipe/george-480-37bcab2f.avif 480w, /images/_gen/equipe/george-800-37bcab2f.avif 800w, /images/_gen/equipe/george-913-37bcab2f.avif 913w",
+        "webp": "/images/_gen/equipe/george-480-37bcab2f.webp 480w, /images/_gen/equipe/george-800-37bcab2f.webp 800w, /images/_gen/equipe/george-913-37bcab2f.webp 913w",
         "png": ""
       },
-      "src": "/images/_gen/equipe/george-800-a9d6a215.webp"
+      "src": "/images/_gen/equipe/george-800-37bcab2f.webp"
     },
     "eventos/barber-day-academy-01": {
       "w": 1080,

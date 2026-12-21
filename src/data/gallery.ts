@@ -131,7 +131,7 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
     alt: 'Fachada da Barbearia 14 de Julho na Rua Galiente, Parque Potira, Caucaia',
   },
   'equipe/george': {
-    alt: 'George Silva, fundador da Barbearia 14 de Julho, em frente à parede amarela',
+    alt: 'George Silva, fundador da Barbearia 14 de Julho, de dólmã preta em frente à logo da barbearia na parede amarela',
   },
 }
 
