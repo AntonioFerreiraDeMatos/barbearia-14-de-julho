@@ -29,6 +29,36 @@ function prefersDataSaving() {
   return Boolean(conn?.saveData)
 }
 
+/**
+ * Logo original (sem alterar o desenho) com vida ao redor, só em CSS (leve em qualquer aparelho):
+ * brilho que pulsa, anel de luz girando, órbita com pontinhos e um reflexo que passa pelo logo.
+ */
+function LivelyLogo({ size }: { size: number }) {
+  return (
+    <div className="logo-alive relative animate-float-slow" style={{ width: size, height: size }}>
+      {/* brilho que pulsa atrás */}
+      <div
+        aria-hidden="true"
+        className="logo-glow absolute -inset-16 rounded-full bg-[radial-gradient(circle,rgb(255_222_58/0.4),transparent_65%)]"
+      />
+      {/* órbita tracejada girando devagar, ao contrário */}
+      <div aria-hidden="true" className="logo-orbit-slow absolute -inset-8 rounded-full border border-dashed border-brand/30" />
+      {/* pontinhos de luz percorrendo a órbita */}
+      <div aria-hidden="true" className="logo-orbit absolute -inset-8">
+        <span className="absolute left-1/2 top-0 size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-neon shadow-[0_0_14px_4px_rgb(255_222_58/0.8)]" />
+        <span className="absolute bottom-0 left-1/2 size-1.5 -translate-x-1/2 translate-y-1/2 rounded-full bg-paper shadow-[0_0_10px_3px_rgb(255_255_255/0.6)]" />
+      </div>
+      {/* anel de luz que gira colado no logo */}
+      <div aria-hidden="true" className="logo-ring absolute -inset-2.5 rounded-full" />
+      {/* o logo, intacto, com um reflexo de luz passando por cima */}
+      <div className="relative overflow-hidden rounded-full">
+        <Logo size={size} priority decorative />
+        <span aria-hidden="true" className="logo-shine pointer-events-none absolute inset-y-0 -left-1/2 w-1/2" />
+      </div>
+    </div>
+  )
+}
+
 const WAKE_EVENTS = ['pointermove', 'pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll'] as const
 
 /**
@@ -41,6 +71,8 @@ const WAKE_EVENTS = ['pointermove', 'pointerdown', 'touchstart', 'wheel', 'keydo
 export function Hero3D({ className }: { className?: string }) {
   const reduce = useReducedMotion()
   const compact = !useMediaQuery('(min-width: 1024px)')
+  // PC de monitor grande e TV: logo maior, acompanhando o título
+  const big = useMediaQuery('(min-width: 1536px)')
   // 3D só em computador (tela larga + mouse). Celular e tablet ficam com o logo estático:
   // o three.js pesa ~260 KB comprimido e a cena exige GPU, o que deixava a rolagem pesada.
   const desktop = useDesktopFx()
@@ -76,13 +108,7 @@ export function Hero3D({ className }: { className?: string }) {
           ready ? 'scale-90 opacity-0' : 'opacity-100',
         )}
       >
-        <div className="relative animate-float-slow">
-          <div
-            aria-hidden="true"
-            className="absolute -inset-16 rounded-full bg-[radial-gradient(circle,rgb(255_222_58/0.35),transparent_65%)]"
-          />
-          <Logo size={compact ? 190 : 270} priority decorative className="relative" />
-        </div>
+        <LivelyLogo size={compact ? 190 : big ? 340 : 270} />
       </div>
 
       {load && (

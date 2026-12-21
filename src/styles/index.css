@@ -291,6 +291,52 @@ html.lenis body {
   }
 }
 
+/* Logo do topo "vivo": só transform/opacity (roda leve no celular, tablet, PC e TV) */
+@keyframes logo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes logo-glow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+@keyframes logo-shine {
+  0%,
+  55% {
+    transform: translateX(0) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(400%) skewX(-20deg);
+  }
+}
+.logo-glow {
+  animation: logo-glow 3.2s ease-in-out infinite;
+}
+.logo-orbit {
+  animation: logo-spin 9s linear infinite;
+}
+.logo-orbit-slow {
+  animation: logo-spin 40s linear infinite reverse;
+}
+.logo-ring {
+  background: conic-gradient(from 0deg, transparent 0 55%, rgb(255 222 58 / 0.15) 70%, #ffde3a 96%, transparent 100%);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+  animation: logo-spin 4s linear infinite;
+}
+.logo-shine {
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.45), transparent);
+  animation: logo-shine 4.5s ease-in-out infinite;
+}
+
 /* Faixa listrada do poste de barbeiro — cores clássicas: vermelho, branco e azul */
 @utility barber-stripes {
   background-image: repeating-linear-gradient(
@@ -459,6 +505,31 @@ html.lenis body {
   }
   .animate-marquee-reverse {
     animation-duration: 44s !important;
+    animation-iteration-count: infinite !important;
+  }
+  /* Logo do topo: decorativo, continua vivo */
+  .logo-alive.animate-float-slow {
+    animation-duration: 14s !important;
+    animation-iteration-count: infinite !important;
+  }
+  .logo-glow {
+    animation-duration: 3.2s !important;
+    animation-iteration-count: infinite !important;
+  }
+  .logo-orbit {
+    animation-duration: 9s !important;
+    animation-iteration-count: infinite !important;
+  }
+  .logo-orbit-slow {
+    animation-duration: 40s !important;
+    animation-iteration-count: infinite !important;
+  }
+  .logo-ring {
+    animation-duration: 4s !important;
+    animation-iteration-count: infinite !important;
+  }
+  .logo-shine {
+    animation-duration: 4.5s !important;
     animation-iteration-count: infinite !important;
   }
   /* Poste de barbeiro: decorativo, continua girando */
