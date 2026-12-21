@@ -1,10 +1,10 @@
 import { ArrowUpRight, Map } from 'lucide-react'
 import { m } from 'motion/react'
 import { useMemo, useState } from 'react'
-import { Carousel3D, type Slide } from '@/components/ui/Carousel3D'
 import { DataIcon } from '@/components/ui/Icons'
 import { Lightbox } from '@/components/ui/Lightbox'
 import { PendingBadge } from '@/components/ui/Misc'
+import { PhotoShowcase, type Slide } from '@/components/ui/PhotoShowcase'
 import { Reveal, Stagger } from '@/components/ui/Reveal'
 import { staggerChild } from '@/components/ui/variants'
 import { SectionHeading } from '@/components/ui/SectionHeading'
@@ -41,7 +41,7 @@ export function Structure() {
         />
 
         <Reveal delay={0.1} className="mt-14">
-          <Carousel3D slides={slides} onOpen={setLightbox} />
+          <PhotoShowcase slides={slides} onOpen={setLightbox} label="Fotos da estrutura da barbearia" />
         </Reveal>
 
         <div className="mt-20 grid gap-6 lg:grid-cols-[1.6fr_1fr]">

@@ -52,12 +52,12 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
   'produtos/fox-pasta-laranja-01': { caption: 'Pomada laranja', alt: 'Potes de pomada Fox Men em tom laranja' },
   'produtos/fox-balm-barba-01': { caption: 'Balm para barba', alt: 'Três frascos de balm para barba Fox Men' },
   'produtos/fox-shampoo-01': { caption: 'Shampoo anticaspa', alt: 'Três frascos de shampoo anticaspa Fox Men' },
-  'cortes/degrade-01': { alt: 'Degradê baixo com topo texturizado em cliente de óculos' },
+  'cortes/degrade-01': { caption: 'Degradê', alt: 'Degradê baixo com topo texturizado em cliente de óculos' },
   'cortes/degrade-02': { alt: 'Degradê alto com acabamento na nuca, visto de trás' },
   'cortes/degrade-03': { alt: 'Degradê na lateral com barba alinhada' },
   'cortes/degrade-04': { alt: 'Degradê com topo cacheado e risco na lateral' },
   'cortes/barba-01': { alt: 'Barba cheia desenhada e corte com degradê na lateral' },
-  'cortes/social-01': { alt: 'Cliente sorrindo com cabelo cacheado após o corte' },
+  'cortes/social-01': { caption: 'Afro', alt: 'Cliente sorrindo com cabelo cacheado após o corte' },
   'infantil/infantil-01': { caption: 'Corte infantil', alt: 'Menino sorrindo na cadeira após corte com risco' },
   'infantil/infantil-02': {
     caption: 'Meu 1º corte',
@@ -90,7 +90,7 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
     caption: 'Atualização constante',
     alt: 'George Silva com a dólmã da Barbearia 14 de Julho em evento de barbearia',
   },
-  'cortes/degrade-05': { alt: 'Degradê alto com topo texturizado e barba baixa, na parede amarela da barbearia' },
+  'cortes/degrade-05': { caption: 'Social', alt: 'Degradê alto com topo texturizado e barba baixa, na parede amarela da barbearia' },
   'cortes/navalhado-01': { alt: 'Cabelo cacheado com degradê na nuca e risco em forma de raio feito na navalha' },
   'infantil/infantil-06': {
     caption: 'Corte no carrinho',
