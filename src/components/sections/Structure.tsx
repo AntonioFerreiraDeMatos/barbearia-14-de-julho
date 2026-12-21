@@ -34,10 +34,10 @@ export function Structure() {
           eyebrow="Nossa estrutura"
           title={
             <>
-              Um espaço agradável, <em>confortável</em>
+              Um espaço agradável, confortável para receber <em>você e sua família</em>
             </>
           }
-          description="Para receber você e sua família. Mesa para jogar xadrez ou dama enquanto espera seu atendimento."
+          description="Mesa para jogar xadrez ou dama em poltrona confortável enquanto espera seu atendimento."
         />
 
         <Reveal delay={0.1} className="mt-14">
