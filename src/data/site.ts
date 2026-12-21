@@ -32,7 +32,7 @@ export interface DayHours {
 export const site = {
   name: 'Barbearia 14 de Julho',
   shortName: '14 de Julho',
-  slogan: 'Experiência, cuidado do seu estilo e autoestima',
+  slogan: 'Experiência, cuidando do seu estilo e autoestima',
   /** Frase que o George usa nas redes */
   tagline: 'Vem viver essa experiência!',
 
