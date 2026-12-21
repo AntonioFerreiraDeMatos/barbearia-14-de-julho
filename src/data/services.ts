@@ -39,7 +39,7 @@ export const services: Service[] = [
     id: 'corte',
     icon: 'scissors',
     title: 'Corte de cabelo',
-    description: 'Na máquina ou só na tesoura: degradê, navalhado, social ou disfarçado, pensado para o seu rosto.',
+    description: 'Na máquina ou só na tesoura: degradê navalhado, afro freestyle, social ou disfarçado, pensado para o seu rosto.',
     items: [
       { name: 'Corte de cabelo', price: 30 },
       { name: 'Corte só na tesoura', price: 35 },

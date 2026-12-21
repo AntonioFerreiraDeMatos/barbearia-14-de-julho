@@ -164,7 +164,7 @@ export const site = {
     { id: 'contato', label: 'Contato' },
   ],
 
-  marquee: ['Corte', 'Barba', 'Barboterapia', 'Infantil', 'Degradê', 'Navalhado', 'Hidratação', 'Luzes'],
+  marquee: ['Corte', 'Barba', 'Barboterapia', 'Infantil', 'Degradê navalhado', 'Afro Freestyle', 'Hidratação', 'Luzes'],
 
   trust: [
     { icon: 'star', title: '5,0 no Google', text: '37 avaliações' },
