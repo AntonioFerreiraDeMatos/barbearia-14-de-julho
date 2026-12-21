@@ -27,16 +27,16 @@ export const fixedFilters = ['degrade', 'social', 'barba', 'infantil']
 export const captions: Record<string, { alt?: string; caption?: string }> = {
   // ----- Fotos do Instagram @barbearia.14dejulho (21/11/2026) -----
   'estrutura/salao': {
-    caption: 'O salão',
+    caption: 'Barbearia',
     alt: 'Salão da Barbearia 14 de Julho com paredes amarelas, cadeiras de barbeiro e a parede xadrez',
   },
   // ----- Reforma do salão (20/12/2026) -----
   'estrutura/reforma-salao-02': {
-    caption: 'Salão reformado',
+    caption: 'Ambiente climatizado',
     alt: 'Salão reformado da Barbearia 14 de Julho com paredes amarelas, piso claro e cadeiras de barbeiro',
   },
   'estrutura/reforma-salao-03': {
-    caption: 'Nova área de espera',
+    caption: 'Área de espera',
     alt: 'Área de espera da barbearia com poltronas amarelas, mesa de xadrez e painel de aquário',
   },
   'estrutura/reforma-salao-04': {
@@ -107,7 +107,7 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
     alt: 'Parede amarela da Barbearia 14 de Julho com espelhos e cadeiras de barbeiro',
   },
   'estrutura/tijolos': {
-    caption: 'Tijolinho aparente',
+    caption: 'Atendimento adulto e infantil',
     alt: 'Barbeiro e cliente em frente à parede de tijolos aparentes da barbearia',
   },
   'estrutura/tambores': {

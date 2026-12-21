@@ -84,11 +84,14 @@ export function Lightbox({ items, index, onClose, onChange }: LightboxProps) {
           role="dialog"
           aria-modal="true"
           aria-label="Visualizador de fotos"
-          className="fixed inset-0 z-[90] flex flex-col bg-ink/95 backdrop-blur-xl"
-          initial={{ opacity: 0 }}
+          // fundo quase opaco sem desfoque: o desfoque da página inteira deixava a abertura lenta em alguns PCs
+          className="fixed inset-0 z-[90] flex flex-col bg-ink/[0.97]"
+          // aparece na hora: a animação de entrada às vezes não começava e o visualizador ficava
+          // invisível (opacidade 0) travando a página até um segundo clique
+          initial={false}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.3 }}
+          transition={{ duration: 0.2 }}
           data-lenis-prevent
         >
           <div className="flex items-center justify-between gap-4 px-4 py-3 sm:px-6">
@@ -119,6 +122,8 @@ export function Lightbox({ items, index, onClose, onChange }: LightboxProps) {
 
           <div
             ref={stageRef}
+            // clicar no fundo escuro (fora da foto) também fecha
+            onClick={(e) => e.target === e.currentTarget && onClose()}
             className="relative flex flex-1 items-center justify-center overflow-hidden px-2 sm:px-16"
           >
             <AnimatePresence initial={false} custom={dir} mode="popLayout">

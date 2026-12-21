@@ -1,6 +1,6 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { m } from 'motion/react'
-import { useCallback, useEffect, useState, type KeyboardEvent } from 'react'
+import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { useInView } from '@/hooks/useInView'
 import { useMediaQuery } from '@/hooks/useMediaQuery'
 import { useReducedMotion } from '@/hooks/useReducedMotion'
@@ -23,6 +23,7 @@ interface Carousel3DProps {
 /** Carrossel "coverflow" em 3D: arrastar, setas, teclado e autoplay (pausa ao passar o mouse). */
 export function Carousel3D({ slides, onOpen, autoplay = 5000, className }: Carousel3DProps) {
   const [active, setActive] = useState(0)
+  const down = useRef<{ x: number; y: number } | null>(null)
   const [paused, setPaused] = useState(false)
   const reduce = useReducedMotion()
   const wide = useMediaQuery('(min-width: 768px)')
@@ -71,7 +72,22 @@ export function Carousel3D({ slides, onOpen, autoplay = 5000, className }: Carou
             if (info.offset.x < -60 || info.velocity.x < -400) go(1)
             else if (info.offset.x > 60 || info.velocity.x > 400) go(-1)
           }}
-          onTap={() => onOpen?.(active)}
+          // Clique abre a foto mesmo se o mouse/dedo mexer um pouquinho (antes virava "arrasto" e não abria).
+          // Abre a foto que está debaixo do clique (a da frente ou uma das laterais).
+          onPointerDown={(e) => {
+            down.current = { x: e.clientX, y: e.clientY }
+          }}
+          onPointerUp={(e) => {
+            const start = down.current
+            down.current = null
+            if (!start || Math.hypot(e.clientX - start.x, e.clientY - start.y) > 12) return
+            const hit = document
+              .elementsFromPoint(e.clientX, e.clientY)
+              .find((el): el is HTMLElement => el instanceof HTMLElement && el.dataset.slide !== undefined)
+            const i = hit ? Number(hit.dataset.slide) : active
+            setActive(i)
+            onOpen?.(i)
+          }}
           aria-hidden="true"
         />
         {slides.map((s, i) => {
@@ -83,6 +99,7 @@ export function Carousel3D({ slides, onOpen, autoplay = 5000, className }: Carou
           return (
             <m.div
               key={s.key}
+              data-slide={visible ? i : undefined}
               className="absolute left-1/2 top-1/2 h-[88%] w-[68%] max-w-[440px] sm:w-[52%] lg:w-[38%]"
               style={{ zIndex: 10 - abs, transformStyle: 'preserve-3d' }}
               initial={false}
