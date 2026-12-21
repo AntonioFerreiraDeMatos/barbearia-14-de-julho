@@ -48,7 +48,7 @@ export function BarberPole({ className }: { className?: string }) {
     <div aria-hidden="true" className={cn('flex flex-col items-center', className)}>
       <span className="h-3 w-9 rounded-t-full bg-gradient-to-b from-neutral-200 to-neutral-500" />
       <span className="relative h-40 w-7 overflow-hidden rounded-sm border-x border-white/20">
-        <span className="absolute inset-x-0 -top-14 bottom-0 animate-pole barber-stripes" />
+        <span className="absolute inset-x-0 -top-16 bottom-0 animate-pole barber-stripes" />
         <span className="absolute inset-0 bg-gradient-to-r from-black/55 via-white/25 to-black/60" />
       </span>
       <span className="h-3 w-9 rounded-b-full bg-gradient-to-t from-neutral-200 to-neutral-500" />

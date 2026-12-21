@@ -52,7 +52,8 @@
   }
   @keyframes pole {
     to {
-      transform: translate3d(0, 56px, 0);
+      /* período vertical das listras = 40px × √2 (faixa diagonal a 45°): emenda sem pulo */
+      transform: translate3d(0, 56.5685px, 0);
     }
   }
   @keyframes float-slow {
@@ -290,16 +291,15 @@ html.lenis body {
   }
 }
 
-/* Faixa listrada do poste de barbeiro */
+/* Faixa listrada do poste de barbeiro — cores clássicas: vermelho, branco e azul */
 @utility barber-stripes {
   background-image: repeating-linear-gradient(
     -45deg,
-    var(--color-brand) 0 10px,
-    var(--color-ink) 10px 20px,
-    var(--color-paper) 20px 28px,
-    var(--color-ink) 28px 38px
+    #d91e2a 0 10px,
+    #f5f5f5 10px 20px,
+    #1f4fbf 20px 30px,
+    #f5f5f5 30px 40px
   );
-  background-size: 100% 56px;
 }
 
 /* Brilho que atravessa botões */
@@ -459,6 +459,11 @@ html.lenis body {
   }
   .animate-marquee-reverse {
     animation-duration: 44s !important;
+    animation-iteration-count: infinite !important;
+  }
+  /* Poste de barbeiro: decorativo, continua girando */
+  .animate-pole {
+    animation-duration: 1.6s !important;
     animation-iteration-count: infinite !important;
   }
 }
