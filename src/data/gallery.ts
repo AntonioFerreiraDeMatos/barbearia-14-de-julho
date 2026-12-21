@@ -32,15 +32,15 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
   },
   // ----- Reforma do salão (20/12/2026) -----
   'estrutura/reforma-salao-02': {
-    caption: 'Ambiente climatizado',
+    caption: 'Atendimento Adulto e Infantil',
     alt: 'Salão reformado da Barbearia 14 de Julho com paredes amarelas, piso claro e cadeiras de barbeiro',
   },
   'estrutura/reforma-salao-03': {
-    caption: 'Área de espera',
+    caption: 'Jogo de Xadrez e Damas',
     alt: 'Área de espera da barbearia com poltronas amarelas, mesa de xadrez e painel de aquário',
   },
   'estrutura/reforma-salao-04': {
-    caption: 'Entrada e espera',
+    caption: 'Jogo de Xadrez e Damas',
     alt: 'Entrada da barbearia com poltronas amarelas, plantas e o letreiro 14 de Julho na parede',
   },
   // ----- Produtos Fox Men (20/12/2026) -----
