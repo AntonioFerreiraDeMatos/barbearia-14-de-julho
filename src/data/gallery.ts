@@ -40,7 +40,7 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
     alt: 'Área de espera da barbearia com poltronas amarelas, mesa de xadrez e painel de aquário',
   },
   'estrutura/reforma-salao-04': {
-    caption: 'Jogo de Xadrez e Damas',
+    caption: 'Área de Espera e Jogos',
     alt: 'Entrada da barbearia com poltronas amarelas, plantas e o letreiro 14 de Julho na parede',
   },
   // ----- Produtos Fox Men (20/12/2026) -----

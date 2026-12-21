@@ -37,7 +37,7 @@ export function Structure() {
               Um espaço agradável, confortável para receber <em>você e sua família</em>
             </>
           }
-          description="Mesa para jogar xadrez ou dama em poltrona confortável enquanto espera seu atendimento."
+          description="Mesa para jogar xadrez ou damas em poltrona confortável enquanto espera seu atendimento."
         />
 
         <Reveal delay={0.1} className="mt-14">
