@@ -1,8 +1,8 @@
 import { ArrowRight, CalendarCheck } from 'lucide-react'
 import { m, useScroll, useTransform } from 'motion/react'
 import { useRef, type CSSProperties } from 'react'
-import { Hero3D } from '@/components/three/Hero3D'
 import { ButtonLink } from '@/components/ui/Button'
+import { HeroLogo } from '@/components/ui/HeroLogo'
 import { GoogleIcon, WhatsAppIcon } from '@/components/ui/Icons'
 import { Stars } from '@/components/ui/Misc'
 import { OpenBadge } from '@/components/ui/OpenBadge'
@@ -150,9 +150,9 @@ export function Hero() {
           </div>
         </m.div>
 
-        {/* ---------- 3D ---------- */}
+        {/* ---------- Logo animado ---------- */}
         <div className="intro-zoom relative order-1 lg:order-2" style={d(0)}>
-          <Hero3D className="mx-auto aspect-[16/11] w-full max-w-[640px] lg:aspect-square" />
+          <HeroLogo className="mx-auto aspect-[16/11] w-full max-w-[640px] lg:aspect-square" />
         </div>
       </div>
 

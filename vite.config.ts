@@ -15,8 +15,6 @@ export default defineConfig(({ mode }) => {
     },
     build: {
       target: 'es2022',
-      // o chunk 3D (three.js) é grande, mas é carregado depois, sob demanda
-      chunkSizeWarningLimit: 1000,
     },
     server: { port: 5173, open: false },
     // `npm run preview` usa a mesma política de segurança (CSP) do .htaccess,
