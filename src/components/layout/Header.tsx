@@ -13,14 +13,13 @@ import {
 import { m, useScroll, useSpring } from 'motion/react'
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { ButtonLink } from '@/components/ui/Button'
-import { InstagramIcon, WhatsAppIcon } from '@/components/ui/Icons'
+import { InstagramIcon } from '@/components/ui/Icons'
 import { Logo } from '@/components/ui/Logo'
 import { OpenBadge } from '@/components/ui/OpenBadge'
 import { site } from '@/data/site'
 import { useScrollSpy } from '@/hooks/useScrollSpy'
 import { cn } from '@/utils/cn'
 import { lockScroll, scrollToId } from '@/utils/scroll'
-import { whatsappLink } from '@/utils/whatsapp'
 
 /** Ícone de cada item do menu do celular (pelo id da seção em site.nav) */
 const NAV_ICONS: Record<string, LucideIcon> = {
@@ -246,20 +245,9 @@ export function Header() {
             </nav>
             {/* Ações no rodapé do menu */}
             <div className="menu-fade relative mt-auto pt-6">
-              <div className="grid grid-cols-2 gap-2">
-                <ButtonLink href={site.contact.bookingUrl} external icon={<CalendarCheck />} className="w-full">
-                  Agendar
-                </ButtonLink>
-                <ButtonLink
-                  href={whatsappLink()}
-                  external
-                  variant="glass"
-                  icon={<WhatsAppIcon className="text-whats" />}
-                  className="w-full"
-                >
-                  WhatsApp
-                </ButtonLink>
-              </div>
+              <ButtonLink href={site.contact.bookingUrl} external icon={<CalendarCheck />} className="w-full">
+                Agendar online
+              </ButtonLink>
               <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-sm">
                 <OpenBadge />
                 <a

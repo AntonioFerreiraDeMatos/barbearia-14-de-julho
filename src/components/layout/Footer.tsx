@@ -1,15 +1,14 @@
-import { CalendarCheck, MapPin, Phone, Star } from 'lucide-react'
+import { CalendarCheck, MapPin, Star } from 'lucide-react'
 import { m, useScroll, useTransform } from 'motion/react'
 import { useRef, type MouseEvent } from 'react'
 import { ButtonLink } from '@/components/ui/Button'
-import { InstagramIcon, WhatsAppIcon } from '@/components/ui/Icons'
+import { InstagramIcon } from '@/components/ui/Icons'
 import { Logo } from '@/components/ui/Logo'
 import { site } from '@/data/site'
 import { useDesktopFx } from '@/hooks/useMediaQuery'
 import { useReducedMotion } from '@/hooks/useReducedMotion'
 import { formatPeriods } from '@/utils/hours'
 import { scrollToId } from '@/utils/scroll'
-import { whatsappLink } from '@/utils/whatsapp'
 
 export function Footer() {
   const ref = useRef<HTMLElement>(null)
@@ -47,15 +46,6 @@ export function Footer() {
                 <CalendarCheck className="size-5 text-brand" aria-hidden="true" /> Agendar online
                 <span className="sr-only"> (abre em nova aba)</span>
               </a>
-              <a
-                href={whatsappLink()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full border-2 border-ink px-8 font-bold transition hover:bg-ink hover:text-paper"
-              >
-                <WhatsAppIcon size={20} /> WhatsApp
-                <span className="sr-only"> (abre em nova aba)</span>
-              </a>
             </div>
           </div>
         </div>
@@ -84,15 +74,6 @@ export function Footer() {
               aria-label="Instagram da barbearia (abre em nova aba)"
             >
               <InstagramIcon size={20} />
-            </a>
-            <a
-              href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="grid size-12 place-items-center rounded-full glass text-paper transition hover:border-brand/60 hover:text-neon"
-              aria-label="WhatsApp (abre em nova aba)"
-            >
-              <WhatsAppIcon size={20} />
             </a>
           </div>
         </div>
@@ -125,10 +106,10 @@ export function Footer() {
               </a>
             </li>
             <li className="flex gap-2">
-              <Phone className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden="true" />
-              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="hover:text-neon">
-                {site.contact.whatsappDisplay}
-                <span className="sr-only"> (WhatsApp, abre em nova aba)</span>
+              <CalendarCheck className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden="true" />
+              <a href={site.contact.bookingUrl} target="_blank" rel="noopener noreferrer" className="hover:text-neon">
+                Agendar online
+                <span className="sr-only"> (abre em nova aba)</span>
               </a>
             </li>
             <li className="flex gap-2">
@@ -173,7 +154,7 @@ export function Footer() {
       </m.p>
 
       <div className="relative border-t border-white/[0.06]">
-        {/* Centralizado e com folga embaixo: os botões flutuantes (WhatsApp / topo) ficam no canto direito */}
+        {/* Centralizado e com folga embaixo: os botões flutuantes (agendar / topo) ficam no canto direito */}
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-1 px-4 pb-40 pt-6 text-center text-xs text-muted sm:px-6 lg:px-8 lg:pb-8">
           <p suppressHydrationWarning>
             © {year} <span className="text-brand">{site.name}</span>. Todos os direitos reservados.

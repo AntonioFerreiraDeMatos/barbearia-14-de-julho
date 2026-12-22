@@ -3,7 +3,7 @@ import { m, useScroll, useTransform } from 'motion/react'
 import { useRef, type CSSProperties } from 'react'
 import { ButtonLink } from '@/components/ui/Button'
 import { HeroLogo } from '@/components/ui/HeroLogo'
-import { GoogleIcon, WhatsAppIcon } from '@/components/ui/Icons'
+import { GoogleIcon } from '@/components/ui/Icons'
 import { Stars } from '@/components/ui/Misc'
 import { OpenBadge } from '@/components/ui/OpenBadge'
 import { SmartImage } from '@/components/ui/SmartImage'
@@ -12,7 +12,6 @@ import { useDesktopFx } from '@/hooks/useMediaQuery'
 import { useReducedMotion } from '@/hooks/useReducedMotion'
 import { getImage, getVideo } from '@/utils/images'
 import { scrollToId } from '@/utils/scroll'
-import { whatsappLink } from '@/utils/whatsapp'
 
 /**
  * As animações de entrada do topo são em CSS (classes intro-*, em index.css):
@@ -112,16 +111,6 @@ export function Hero() {
               iconRight={<ArrowRight />}
             >
               Agendar online
-            </ButtonLink>
-            <ButtonLink
-              href={whatsappLink()}
-              external
-              size="lg"
-              variant="glass"
-              magnetic
-              icon={<WhatsAppIcon className="text-whats" />}
-            >
-              Chamar no WhatsApp
             </ButtonLink>
           </div>
 

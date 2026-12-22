@@ -82,7 +82,7 @@ export function getOpenStatus(hours: DayHours[], now: ZonedNow): OpenStatus {
     if (!byDay.has(day)) continue
     const periods = byDay.get(day)
     if (periods === null || periods === undefined) {
-      return { state: 'closed', label: 'Fechado agora', detail: 'Consulte o próximo horário no WhatsApp' }
+      return { state: 'closed', label: 'Fechado agora', detail: 'Consulte os horários no agendamento online' }
     }
     if (periods.length) {
       const when = offset === 1 ? 'amanhã' : DAY_NAMES[day]

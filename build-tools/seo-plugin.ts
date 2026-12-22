@@ -95,7 +95,6 @@ export function seoPlugin(opts: { siteUrl?: string } = {}): Plugin {
           name: site.name,
           description: site.seo.description,
           url: siteUrl + '/',
-          telephone: site.contact.phoneE164,
           ...(ogImage ? { image: [ogImage] } : {}),
           ...(m.logo ? { logo: siteUrl + m.logo.png512 } : {}),
           address: {

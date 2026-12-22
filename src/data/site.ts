@@ -44,11 +44,9 @@ export const site = {
   },
 
   contact: {
+    // WhatsApp: só para compra de produtos (o número não aparece escrito no site, a pedido do cliente)
     whatsappNumber: '5585986069141', // só dígitos, com 55 + DDD
-    whatsappDisplay: '(85) 98606-9141',
-    phoneE164: '+5585986069141',
     whatsappDefaultMessage: 'Olá! Vim pelo site e gostaria de tirar uma dúvida.',
-    whatsappKidsMessage: 'Olá! Vim pelo site e gostaria de agendar um corte infantil.',
     bookingUrl: 'https://agendin.com.br/barbearia14dejulho',
   },
 

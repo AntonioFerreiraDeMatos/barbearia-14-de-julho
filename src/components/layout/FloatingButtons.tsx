@@ -1,14 +1,12 @@
 import { ArrowUp, CalendarCheck } from 'lucide-react'
 import { AnimatePresence, m, useScroll, useTransform } from 'motion/react'
 import { useEffect, useState } from 'react'
-import { WhatsAppIcon } from '@/components/ui/Icons'
 import { site } from '@/data/site'
 import { cn } from '@/utils/cn'
 import { scrollToTop } from '@/utils/scroll'
-import { whatsappLink } from '@/utils/whatsapp'
 
 /**
- * Celular: barra fixa embaixo (Agendar · WhatsApp · Topo). Antes eram botões redondos no canto
+ * Celular: barra fixa embaixo (Agendar · Topo). Antes eram botões redondos no canto
  * direito, que cobriam preços, textos e fotos alinhados à direita.
  * Tablet/computador: botão de agendamento com pulso + voltar ao topo com anel de progresso.
  */
@@ -41,15 +39,6 @@ export function FloatingButtons() {
             <CalendarCheck className="size-5" aria-hidden="true" />
             Agendar online
             <span className="sr-only"> (abre em nova aba)</span>
-          </a>
-          <a
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="grid size-12 shrink-0 place-items-center rounded-full bg-whats text-ink active:scale-95"
-            aria-label="WhatsApp (abre em nova aba)"
-          >
-            <WhatsAppIcon size={22} />
           </a>
           <button
             type="button"

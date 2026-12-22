@@ -539,7 +539,7 @@ html.lenis body {
   }
 }
 
-/* Barra de ações do celular some enquanto o menu está aberto (o menu já tem Agendar/WhatsApp) */
+/* Barra de ações do celular some enquanto o menu está aberto (o menu já tem Agendar) */
 html[data-menu='open'] .quick-bar {
   display: none;
 }

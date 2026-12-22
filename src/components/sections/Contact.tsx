@@ -1,6 +1,6 @@
-import { CalendarCheck, Clock, MapPin, Navigation, Phone } from 'lucide-react'
+import { CalendarCheck, Clock, MapPin, Navigation } from 'lucide-react'
 import { ButtonLink } from '@/components/ui/Button'
-import { InstagramIcon, WhatsAppIcon } from '@/components/ui/Icons'
+import { InstagramIcon } from '@/components/ui/Icons'
 import { PendingBadge } from '@/components/ui/Misc'
 import { OpenBadge } from '@/components/ui/OpenBadge'
 import { Reveal } from '@/components/ui/Reveal'
@@ -9,7 +9,6 @@ import { site } from '@/data/site'
 import { useOpenNow } from '@/hooks/useOpenNow'
 import { cn } from '@/utils/cn'
 import { formatPeriods } from '@/utils/hours'
-import { whatsappLink } from '@/utils/whatsapp'
 
 export function Contact() {
   const { today } = useOpenNow()
@@ -25,7 +24,7 @@ export function Contact() {
               Te esperamos <em>aqui</em>
             </>
           }
-          description="Agende online, chame no WhatsApp ou venha direto. O mapa abaixo mostra o caminho."
+          description="Agende online ou venha direto. O mapa abaixo mostra o caminho."
         />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-[1fr_1.15fr]">
@@ -44,18 +43,6 @@ export function Contact() {
                   <span className="text-muted">CEP {site.address.postalCode}</span>
                 </p>
                 <p className="mt-2 text-sm text-muted">Plus Code: {site.address.plusCode}</p>
-                <p className="mt-4 flex items-center gap-2 text-paper">
-                  <Phone className="size-4 text-brand" aria-hidden="true" />
-                  <a
-                    href={whatsappLink()}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="min-h-11 py-2 hover:text-neon"
-                  >
-                    {site.contact.whatsappDisplay} <span className="text-sm text-muted">(WhatsApp)</span>
-                    <span className="sr-only"> (abre em nova aba)</span>
-                  </a>
-                </p>
                 <div className="mt-5 flex flex-wrap gap-3">
                   <ButtonLink href={site.maps.directionsUrl} external size="sm" icon={<Navigation />}>
                     Abrir rota
@@ -110,9 +97,6 @@ export function Contact() {
               <div className="mt-auto flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <ButtonLink href={site.contact.bookingUrl} external icon={<CalendarCheck />}>
                   Agendar online
-                </ButtonLink>
-                <ButtonLink href={whatsappLink()} external variant="whatsapp" icon={<WhatsAppIcon />}>
-                  WhatsApp
                 </ButtonLink>
                 <ButtonLink
                   href={site.social.instagram}

@@ -1,6 +1,6 @@
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, CalendarCheck } from 'lucide-react'
 import { m } from 'motion/react'
-import { DataIcon, WhatsAppIcon } from '@/components/ui/Icons'
+import { DataIcon } from '@/components/ui/Icons'
 import { BarberPole } from '@/components/ui/Misc'
 import { Reveal, Stagger } from '@/components/ui/Reveal'
 import { staggerChild } from '@/components/ui/variants'
@@ -9,7 +9,6 @@ import { TiltCard } from '@/components/ui/TiltCard'
 import { formatBRL, services, type Service, type ServiceItem } from '@/data/services'
 import { cn } from '@/utils/cn'
 import { site } from '@/data/site'
-import { whatsappLink } from '@/utils/whatsapp'
 
 /** Valor do item: "R$ 30,00", "a partir de R$ 30,00" ou um texto ("A combinar"). */
 function PriceValue({ item, large = false }: { item: ServiceItem; large?: boolean }) {
@@ -156,15 +155,16 @@ export function Services() {
         <Reveal y={16}>
           <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:text-left">
             <p className="text-pretty text-sm text-muted">
-              Valores da tabela oficial da barbearia. Ficou com dúvida ou quer combinar mais de um serviço?
+              Valores da tabela oficial da barbearia. Escolha o serviço e o horário direto no agendamento.
             </p>
             <a
-              href={whatsappLink()}
+              href={site.contact.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border border-whats/40 px-4 text-sm font-bold text-paper transition hover:border-whats hover:bg-whats/10"
+              className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border border-brand/40 px-4 text-sm font-bold text-paper transition hover:border-brand hover:bg-brand/10"
             >
-              <WhatsAppIcon size={18} className="text-whats" /> Falar no WhatsApp
+              <CalendarCheck size={18} className="text-brand" aria-hidden="true" /> Agendar online
+              <span className="sr-only"> (abre em nova aba)</span>
             </a>
           </div>
         </Reveal>
