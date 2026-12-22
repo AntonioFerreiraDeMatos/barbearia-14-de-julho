@@ -86,13 +86,8 @@ export const site = {
     /** Ver as avaliações no Google (perfil da empresa) */
     reviewsUrl:
       'https://www.google.com/maps/search/?api=1&query=%40barbearia.14dejulho%2C%20Rua%20Galiente%201020%2C%20Parque%20Potira%2C%20Caucaia%20-%20CE',
-    /**
-     * Botão "Avaliar no Google". Hoje abre o perfil, onde o cliente toca em "Escrever avaliação".
-     * [CONFIRMAR] MELHOR: no Perfil da Empresa no Google, toque em "Pedir avaliações" e cole
-     * aqui o link curto (ex.: https://g.page/r/XXXXXXXX/review) — ele já abre a tela de estrelas.
-     */
-    writeReviewUrl:
-      'https://www.google.com/maps/search/?api=1&query=%40barbearia.14dejulho%2C%20Rua%20Galiente%201020%2C%20Parque%20Potira%2C%20Caucaia%20-%20CE',
+    /** Botão "Avaliar no Google": link oficial do Perfil da Empresa, já abre a tela de estrelas */
+    writeReviewUrl: 'https://g.page/r/CVH3zORbiBv0EBM/review',
   },
 
   rating: {
