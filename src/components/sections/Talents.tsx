@@ -47,7 +47,7 @@ export function Talents() {
                   className="absolute -right-6 -top-6 size-28 rounded-full bg-brand/10 blur-2xl transition-all duration-700 group-hover:bg-brand/25"
                 />
                 <Icon className="relative size-8 text-brand" strokeWidth={1.5} aria-hidden="true" />
-                <h3 className="relative mt-4 font-display text-3xl tracking-wide text-paper">{h.title}</h3>
+                <h3 className="relative mt-4 font-display text-3xl tracking-wide text-paper md:text-[1.3rem] lg:text-3xl">{h.title}</h3>
                 <p className="relative mt-1 text-sm leading-relaxed text-muted">{h.text}</p>
               </m.article>
             )
