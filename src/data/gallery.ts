@@ -55,15 +55,12 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
   'cortes/degrade-01': { caption: 'Degradê', alt: 'Degradê baixo com topo texturizado em cliente de óculos' },
   'cortes/degrade-02': { alt: 'Degradê alto com acabamento na nuca, visto de trás' },
   'cortes/degrade-03': { alt: 'Degradê na lateral com barba alinhada' },
-  'cortes/degrade-04': { alt: 'Degradê com topo cacheado e risco na lateral' },
   'cortes/barba-01': { alt: 'Barba cheia desenhada e corte com degradê na lateral' },
-  'cortes/social-01': { caption: 'Afro', alt: 'Cliente sorrindo com cabelo cacheado após o corte' },
-  'infantil/infantil-01': { caption: 'Corte infantil', alt: 'Menino sorrindo na cadeira após corte com risco' },
-  'infantil/infantil-02': {
-    caption: 'Meu 1º corte',
-    alt: 'Bebê no colo do barbeiro com o certificado “Meu 1º corte” da Barbearia 14 de Julho',
-  },
   'infantil/infantil-03': { caption: 'Corte infantil', alt: 'Criança de cabelo cacheado com capa infantil colorida' },
+  'infantil/infantil-03b': {
+    caption: 'Meu 1º corte',
+    alt: 'George Silva com um bebê no colo segurando o certificado “Meu 1º corte” da Barbearia 14 de Julho',
+  },
   'infantil/infantil-04': { caption: 'Corte infantil', alt: 'Menino com corte degradê e penteado lateral' },
   'infantil/infantil-05': { caption: 'Corte infantil', alt: 'Menino com capa da barbearia após o corte' },
   'eventos/barber-day-academy-01': {
@@ -76,6 +73,18 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
   },
   'eventos/certificado-01': { caption: 'Certificação', alt: 'Barbeiro recebendo certificado de curso' },
   'eventos/certificado-02': { caption: 'Curso concluído', alt: 'Turma de barbeiros reunida com certificado de curso' },
+  'eventos/certificado-03': {
+    caption: 'Barber Day Academy',
+    alt: 'George Silva, de dólmã amarela, segurando o certificado do Barber Day Academy ao lado de outro participante',
+  },
+  'eventos/certificado-04': {
+    caption: 'Certificado de participação',
+    alt: 'George Silva recebendo certificado de participação em curso',
+  },
+  'eventos/certificado-05': {
+    caption: 'Imersão',
+    alt: 'George Silva com credencial em evento de imersão, ao lado de uma palestrante',
+  },
   'eventos/evento-01': { caption: 'Encontro de barbeiros', alt: 'Grupo de barbeiros reunidos em evento' },
   'eventos/evento-02': { caption: 'Barber Day', alt: 'Barbeiros reunidos em estúdio durante evento' },
   'eventos/evento-03': {
@@ -90,7 +99,7 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
     caption: 'Atualização constante',
     alt: 'George Silva com a dólmã da Barbearia 14 de Julho em evento de barbearia',
   },
-  'cortes/degrade-05': { caption: 'Social', alt: 'Degradê alto com topo texturizado e barba baixa, na parede amarela da barbearia' },
+  'cortes/social-02': { caption: 'Social', alt: 'Degradê alto com topo texturizado e barba baixa, na parede amarela da barbearia' },
   'cortes/navalhado-01': { alt: 'Cabelo cacheado com degradê na nuca e risco em forma de raio feito na navalha' },
   'infantil/infantil-06': {
     caption: 'Corte no carrinho',
@@ -100,6 +109,16 @@ export const captions: Record<string, { alt?: string; caption?: string }> = {
     caption: 'Pronto pra rodar',
     alt: 'Bebê de camisa amarela no carrinho após o corte, com cabelo penteado para trás',
   },
+  'cortes/social-03': { alt: 'Cliente com corte social curto e cavanhaque, sentado na cadeira da barbearia' },
+  'infantil/infantil-08': { alt: 'Criança de chupeta e capa vermelha, com o cabelo penteado para trás' },
+  'cortes/barba-02': { alt: 'Cliente de óculos, de perfil, com barba cheia alinhada e degradê na lateral' },
+  'cortes/barba-03': { alt: 'Cliente de perfil com a cabeça raspada e a barba desenhada' },
+  'infantil/infantil-09': { alt: 'Menino com camisa do Brasil, de perfil, com corte e penteado lateral' },
+  'infantil/infantil-10': { alt: 'Menino sorrindo de capa vermelha, com o cabelo penteado para o lado' },
+  'infantil/infantil-11': { alt: 'George penteando o cabelo de uma criança sentada na cadeirinha de carrinho' },
+  'cortes/degrade-06': { alt: 'Cliente de camisa vermelha com degradê na lateral, em frente à parede verde' },
+  'infantil/infantil-12': { alt: 'Menino sorrindo na cadeirinha de carrinho depois do corte' },
+  'cortes/social-04': { alt: 'George Silva ao lado de um cliente em frente à logo da barbearia' },
   'antes-depois/antes-01': { alt: 'Bebê de cabelo comprido e ondulado antes do corte, no carrinho da barbearia' },
   'antes-depois/depois-01': { alt: 'O mesmo bebê depois do corte, com laterais baixas e cabelo penteado para trás' },
   'estrutura/parede-amarela': {
@@ -174,11 +193,11 @@ export const beforeAfter = [
  * Se deixar vazio, o site escolhe automaticamente fotos das outras pastas.
  */
 export const instagramGrid: string[] = [
-  'cortes/degrade-05',
+  'cortes/social-02',
   'infantil/infantil-06',
   'estrutura/salao',
   'cortes/navalhado-01',
-  'infantil/infantil-02',
+  'infantil/infantil-03b',
   'cortes/barba-01',
   'cortes/degrade-01',
   'eventos/evento-04',

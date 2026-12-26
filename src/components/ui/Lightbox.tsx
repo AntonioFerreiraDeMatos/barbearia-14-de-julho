@@ -182,7 +182,7 @@ export function Lightbox({ items, index, onClose, onChange }: LightboxProps) {
 
           <p className="px-6 pb-6 pt-3 text-center text-sm text-muted">
             {item.caption ?? item.alt}
-            <span className="hidden sm:inline"> · use ← → para navegar e Esc para fechar</span>
+            <span className="hidden sm:inline">{item.caption === '' ? '' : ' · '}use ← → para navegar e Esc para fechar</span>
           </p>
         </m.div>
       )}

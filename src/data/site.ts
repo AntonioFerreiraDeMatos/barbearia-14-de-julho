@@ -191,10 +191,10 @@ export const site = {
   about: {
     eyebrow: 'Sobre nós',
     title: 'Feita com cuidado, do primeiro ao último detalhe',
-    // [CONFIRMAR] história real (ano de abertura, como começou etc.). Edite os parágrafos à vontade.
+    // Texto enviado pelo cliente (26/12/2026)
     paragraphs: [
-      'À frente da Barbearia 14 de Julho está George Silva, barbeiro que trata cada atendimento como uma experiência — e não só como um corte.',
-      'No Parque Potira, em Caucaia, a barbearia virou ponto de encontro: parede amarela, tijolinho aparente, música boa e um barbeiro que ama o que faz. Do degradê mais preciso ao primeiro corte de uma criança, o padrão é o mesmo: atenção total a você.',
+      'À frente da Barbearia 14 de Julho está George Silva, barbeiro que tem o compromisso de unir experiência e conhecimento técnico, personalizando para seus amigos e clientes um atendimento exclusivo. Afinal, nenhum cliente é igual.',
+      'Estilo próprio e particularidades são detalhes pessoais, importantes e valorizados aqui na Barbearia 14 de Julho.',
     ],
     values: [
       { icon: 'heart', title: 'Cuidado', text: 'Escutar antes de cortar. Cada cliente tem um estilo e uma história.' },

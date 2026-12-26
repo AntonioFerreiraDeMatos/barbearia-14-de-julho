@@ -96,6 +96,30 @@
       },
       "src": "/images/_gen/cortes/barba-01-800-3fb712c7.webp"
     },
+    "cortes/barba-02": {
+      "w": 960,
+      "h": 1280,
+      "sig": "167517-1798312089164",
+      "blur": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAADwBQCdASoYACAAPwFsrE6rJiQiMAgBYCAJbACsMttUkkR6IXOxslALQ6h3tA95iVe5laApxga8AAD90kS3Fn308iiynUP6/SLt6F6z5fztQz0vH5IKqLHg8rJ+S8LnK4x25lhyk/5yFsv1SkzbPUQMIsXuLe2HO8gSzlqHBeC50NqISGomHsRv2VUULGc/68RejJc0U9eeAFpyWD/QC2vwYxNMFjCzhc764uapB0jjJeOPVPk9L1o/DHlD+ki8Bh3ZMt2kQoFpMwf4roAtO6gsEIOxgj53zKbbQ5w6+PQ6j6aGbA+V9sCbtfXzVQ0tilbZIDXmtmmpRcL3Y6cgVchiJcZ8O+UYtc51XozR0daqP/duVMW+0Yb8m3/IInBuKT/VQ49sr27wPr+TvK0xjcx8wNYdPh7kAAA=",
+      "srcset": {
+        "avif": "/images/_gen/cortes/barba-02-480-723bac02.avif 480w, /images/_gen/cortes/barba-02-800-723bac02.avif 800w, /images/_gen/cortes/barba-02-960-723bac02.avif 960w",
+        "webp": "/images/_gen/cortes/barba-02-480-723bac02.webp 480w, /images/_gen/cortes/barba-02-800-723bac02.webp 800w, /images/_gen/cortes/barba-02-960-723bac02.webp 960w",
+        "png": ""
+      },
+      "src": "/images/_gen/cortes/barba-02-800-723bac02.webp"
+    },
+    "cortes/barba-03": {
+      "w": 960,
+      "h": 1280,
+      "sig": "118214-1798312089205",
+      "blur": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAADwBQCdASoYACAAPwFurk6rJqQiMAgBYCAJagCdMsyGnBTwGSW1xaitfIUh0CB3D0L6DjoxcXX9gADQRWvm/LK34JVaDps2Rc9TxJpuHve26239Uzn+Gl82/yRhuXbvc6aCyBKdieUjIFdvlr3WBSVvjVLwWzWqhc+2H/IndZHfLckDOOyZZQBCe5ZJVH8EbMC8fIs+dFhinDvUQZKqhIp6a6r09bYPu/+KPWb8iu1UydMzKwu18XtSj1RvRGr0BqR/4QWdwamJ9+ZaItE+vn+FjMpySZNT4dBTRNB6abUupDKs/KWTWP4WDDQDmCg3jmiv8g+YAAA=",
+      "srcset": {
+        "avif": "/images/_gen/cortes/barba-03-480-4281a3de.avif 480w, /images/_gen/cortes/barba-03-800-4281a3de.avif 800w, /images/_gen/cortes/barba-03-960-4281a3de.avif 960w",
+        "webp": "/images/_gen/cortes/barba-03-480-4281a3de.webp 480w, /images/_gen/cortes/barba-03-800-4281a3de.webp 800w, /images/_gen/cortes/barba-03-960-4281a3de.webp 960w",
+        "png": ""
+      },
+      "src": "/images/_gen/cortes/barba-03-800-4281a3de.webp"
+    },
     "cortes/degrade-01": {
       "w": 1440,
       "h": 1800,
@@ -132,29 +156,17 @@
       },
       "src": "/images/_gen/cortes/degrade-03-800-64a59c26.webp"
     },
-    "cortes/degrade-04": {
-      "w": 1440,
-      "h": 1800,
-      "sig": "195372-1795291213985",
-      "blur": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAAAQBgCdASoYAB4APwFysVIrJqSiqAqpYCAJbACB4g4HaXOVCida67OUA4DSLcYbZZ2sumatk06YtbAAzbGXmhx0FIQ6kWnzuH6hQV6mv13neIa7PD3qzcSGJGKRyo+Z9rztYqsqPb/0NHRS8KU89xqb8YDlYL6a4KgDlrBiYIEAMrlVnDhJy6siKU8EL7NpjltJjblheCXd/xlhsiNkvamrPfGPCX3G4RSp9phJv5oKbFZYEMoOzGZFFedHHxIgLDCi387nCErlgzCdJyPJF4GCBA0x/0X5LuAMoqkQdGy6z74CnE95RLSw13e73kDO7V7ZvKu7lgqSpX9aASG/3eNVpR5i+lMfAhddznxvdHw9BJnmHQAAAA==",
+    "cortes/degrade-06": {
+      "w": 960,
+      "h": 1280,
+      "sig": "242267-1798312089404",
+      "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADwBQCdASoYACAAPv1ork6rJaSiMBgMAWAfiWwAvzgwX4dLzF/sGGRCgEKQCcP2BNTJ/v2saCiggAD+0Dw44ydUF2seeA9nZDqZceP1n678E2xemVJ66Qed4MHzqAnfA3f9JdLckWYrAJ9it3XBow7DT8OkjKNbwWW3UxbJQahWpNxIRs9B9wmYBPVYZ6efCC0PZoGC8YgjRDmI3VbL7Z6vlgbRloBG3oFISWfna259rbCj8FnSNueINB/l29moKcbCKkxDGmFsph/f2AxAAA==",
       "srcset": {
-        "avif": "/images/_gen/cortes/degrade-04-480-4446da14.avif 480w, /images/_gen/cortes/degrade-04-800-4446da14.avif 800w, /images/_gen/cortes/degrade-04-1200-4446da14.avif 1200w, /images/_gen/cortes/degrade-04-1440-4446da14.avif 1440w",
-        "webp": "/images/_gen/cortes/degrade-04-480-4446da14.webp 480w, /images/_gen/cortes/degrade-04-800-4446da14.webp 800w, /images/_gen/cortes/degrade-04-1200-4446da14.webp 1200w, /images/_gen/cortes/degrade-04-1440-4446da14.webp 1440w",
+        "avif": "/images/_gen/cortes/degrade-06-480-eea10c9c.avif 480w, /images/_gen/cortes/degrade-06-800-eea10c9c.avif 800w, /images/_gen/cortes/degrade-06-960-eea10c9c.avif 960w",
+        "webp": "/images/_gen/cortes/degrade-06-480-eea10c9c.webp 480w, /images/_gen/cortes/degrade-06-800-eea10c9c.webp 800w, /images/_gen/cortes/degrade-06-960-eea10c9c.webp 960w",
         "png": ""
       },
-      "src": "/images/_gen/cortes/degrade-04-800-4446da14.webp"
-    },
-    "cortes/degrade-05": {
-      "w": 1800,
-      "h": 2400,
-      "sig": "384494-1797776714224",
-      "blur": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAABQBgCdASoYACAAPwFysVIrJqSiqAqpYCAJbACdL0HAAN5uAPmlAhtMq7CvgLbrS5QsfhXN4yDn35ikAAD4tTeK/8HNNUQ2dsGwtWWNGEVku2U+6T8hR5LJrC4YPS/IvFQaETEwb8bnG+qCPeYhRmi26CPi43OVCSkSVjGpxZ8T4JPE34xf6piIVfQXjkwMOv35uYt3OmXqaobznqW46cnQ6exDW8jqdQhpg75ozR4wjpkcHvGyLG5ubdeGsbI9tFJPGEg09AgNpoOfx/tbqRC/HXOuQv4mjFEXUeR5uCk929uyAUBPIFvNdcsUuBV5uY8Y5Qj9CkFDzW1ESNR+d4VIz0ymsYpfOfHZn8VYhEmr0w8KJxf0ttwVonDm6TqBAAA=",
-      "srcset": {
-        "avif": "/images/_gen/cortes/degrade-05-480-10a7b78a.avif 480w, /images/_gen/cortes/degrade-05-800-10a7b78a.avif 800w, /images/_gen/cortes/degrade-05-1200-10a7b78a.avif 1200w, /images/_gen/cortes/degrade-05-1600-10a7b78a.avif 1600w",
-        "webp": "/images/_gen/cortes/degrade-05-480-10a7b78a.webp 480w, /images/_gen/cortes/degrade-05-800-10a7b78a.webp 800w, /images/_gen/cortes/degrade-05-1200-10a7b78a.webp 1200w, /images/_gen/cortes/degrade-05-1600-10a7b78a.webp 1600w",
-        "png": ""
-      },
-      "src": "/images/_gen/cortes/degrade-05-800-10a7b78a.webp"
+      "src": "/images/_gen/cortes/degrade-06-800-eea10c9c.webp"
     },
     "cortes/navalhado-01": {
       "w": 1800,
@@ -168,41 +180,41 @@
       },
       "src": "/images/_gen/cortes/navalhado-01-800-cb9a7122.webp"
     },
-    "cortes/social-01": {
-      "w": 1080,
-      "h": 1080,
-      "sig": "78651-1795291214151",
-      "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBQCdASoYABgAPwF0sVOrJqQiqAgBYCAJagC2yAy+BJE4fKx+n5uEkwsd1HwGTMTpT04A/Dnto9bMoxw0J6yAxLQYqVYssrz1c5twAT4vyOKq9U6BeDgL/dvOdbnlIEANsEHd9yhqvB/TuP97ByWTTFkMg4cJxax0sqtRzFuqU+SX92eZEtko1v2eBCFDG6XeEhO0t5GDXYGzgRTgRM99a+DXyjhgNG5W6sg7Djp1tJaLAK0WGTbMfpIFOAC7RTavqQAA",
+    "cortes/social-02": {
+      "w": 1800,
+      "h": 2400,
+      "sig": "384494-1797776714224",
+      "blur": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAABQBgCdASoYACAAPwFysVIrJqSiqAqpYCAJbACdL0HAAN5uAPmlAhtMq7CvgLbrS5QsfhXN4yDn35ikAAD4tTeK/8HNNUQ2dsGwtWWNGEVku2U+6T8hR5LJrC4YPS/IvFQaETEwb8bnG+qCPeYhRmi26CPi43OVCSkSVjGpxZ8T4JPE34xf6piIVfQXjkwMOv35uYt3OmXqaobznqW46cnQ6exDW8jqdQhpg75ozR4wjpkcHvGyLG5ubdeGsbI9tFJPGEg09AgNpoOfx/tbqRC/HXOuQv4mjFEXUeR5uCk929uyAUBPIFvNdcsUuBV5uY8Y5Qj9CkFDzW1ESNR+d4VIz0ymsYpfOfHZn8VYhEmr0w8KJxf0ttwVonDm6TqBAAA=",
       "srcset": {
-        "avif": "/images/_gen/cortes/social-01-480-e6ac584f.avif 480w, /images/_gen/cortes/social-01-800-e6ac584f.avif 800w, /images/_gen/cortes/social-01-1080-e6ac584f.avif 1080w",
-        "webp": "/images/_gen/cortes/social-01-480-e6ac584f.webp 480w, /images/_gen/cortes/social-01-800-e6ac584f.webp 800w, /images/_gen/cortes/social-01-1080-e6ac584f.webp 1080w",
+        "avif": "/images/_gen/cortes/social-02-480-10a7b78a.avif 480w, /images/_gen/cortes/social-02-800-10a7b78a.avif 800w, /images/_gen/cortes/social-02-1200-10a7b78a.avif 1200w, /images/_gen/cortes/social-02-1600-10a7b78a.avif 1600w",
+        "webp": "/images/_gen/cortes/social-02-480-10a7b78a.webp 480w, /images/_gen/cortes/social-02-800-10a7b78a.webp 800w, /images/_gen/cortes/social-02-1200-10a7b78a.webp 1200w, /images/_gen/cortes/social-02-1600-10a7b78a.webp 1600w",
         "png": ""
       },
-      "src": "/images/_gen/cortes/social-01-800-e6ac584f.webp"
+      "src": "/images/_gen/cortes/social-02-800-10a7b78a.webp"
     },
-    "infantil/infantil-01": {
-      "w": 1440,
-      "h": 1756,
-      "sig": "296925-1795291214227",
-      "blur": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAABQBgCdASoYAB0APwFkq0+rJSOiMBgMAWAgCWwArDNkqQLDdAk78BOZ0nTEOLAQQNsUOf4mZUQJKgxfcAD9/wTFhJy0OTUVpBDtKVHN9yaWiKC2pXMvW+Wf7TIourhB37ad8qmRGBPtYV3e8GpNiWaKtb0Ps1noyhIEmz6C0smCByvRdFDzHJ5hO+pE9uFgUQlVgCI+4vGxAXw3k3cYs05rB7Gk6N7aAEnBqw6uFSd9Bs/jCuwZAQOgyJmd/aGKGqQjSqZ600UPXIZExA2gWpKFe35n2vXDxSNgFbyUNz7Q8DQZqLIvO0JWvZpX1ScKe3J7pdcoX6ey5WKvuoMuV3VJoAA=",
+    "cortes/social-03": {
+      "w": 960,
+      "h": 1280,
+      "sig": "140010-1798312089055",
+      "blur": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAAAwBgCdASoYACAAPvlmpk6qpaMiMAwBUB8JbACdMySul+phIuf18JcLKmx6iauZE11iB8dMLVFmTjMMANnRD4Dv79GlYd7iCh2UFQJUXP2fU9qJcuA3Yo5p2yIqNccNC3BU5B76cj8cpWi9MH/fZ+sMfYJN9ydQ9ugHQriK0QTpJ7+PdqhEyCtAvBFB5hcD07p+L9HgBntoPFmVuxZ+QHBSNHNHZHyGao2LecZxFKk7NFSj3aoA0JTakhAMdPgBM8jb3vbctnwzjgKJnukKkpXHmFq4QoLUs3WMLu2g0PLqHvcUPsYQuJf2W4v4Lypd/o1FEpyCe1yCL0Y7sF88eURuJC35Z80mVUkkGK+Dj1gAAA==",
       "srcset": {
-        "avif": "/images/_gen/infantil/infantil-01-480-223ad589.avif 480w, /images/_gen/infantil/infantil-01-800-223ad589.avif 800w, /images/_gen/infantil/infantil-01-1200-223ad589.avif 1200w, /images/_gen/infantil/infantil-01-1440-223ad589.avif 1440w",
-        "webp": "/images/_gen/infantil/infantil-01-480-223ad589.webp 480w, /images/_gen/infantil/infantil-01-800-223ad589.webp 800w, /images/_gen/infantil/infantil-01-1200-223ad589.webp 1200w, /images/_gen/infantil/infantil-01-1440-223ad589.webp 1440w",
+        "avif": "/images/_gen/cortes/social-03-480-8a89cc76.avif 480w, /images/_gen/cortes/social-03-800-8a89cc76.avif 800w, /images/_gen/cortes/social-03-960-8a89cc76.avif 960w",
+        "webp": "/images/_gen/cortes/social-03-480-8a89cc76.webp 480w, /images/_gen/cortes/social-03-800-8a89cc76.webp 800w, /images/_gen/cortes/social-03-960-8a89cc76.webp 960w",
         "png": ""
       },
-      "src": "/images/_gen/infantil/infantil-01-800-223ad589.webp"
+      "src": "/images/_gen/cortes/social-03-800-8a89cc76.webp"
     },
-    "infantil/infantil-02": {
-      "w": 1080,
-      "h": 1080,
-      "sig": "90402-1795291214301",
-      "blur": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAADwBQCdASoYABgAPwF2s1OrJySiqAgBYCAJaAC+euivbjO4Rqroyd21+x8G85zYMx/prrrf7+W9AAD8q699ZTv1KNH06if0LJwTfd5iwnCNYX73nPDmz00ZmR+fV/aH2t8Bfw1aqWaOdiKJJfANFlmeb8eBasVFEtOs8YprjPw1y3X/P3pJrL0o5epzQoGY/YG+LaF7BMRQJfnkduUVck6Ra0YhgwZt5aSC//S7U/55l714nktDBkRvSxFwKBiL3culJ6TBXmwiobrKLgtMPf1K+8x8z+D1SvC3DePaqjLBlPXkkO8NUl8K0hvjMbom2S5ofvIIRLdW1oI2fz1K+U/roWZXMm6AAAA=",
+    "cortes/social-04": {
+      "w": 960,
+      "h": 1280,
+      "sig": "115142-1798312089470",
+      "blur": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADwBQCdASoYACAAPwFqrE6rJiQiMAgBYCAJbACxH5M8OIACd09z8vElhIDNfHVdUt/k9gULk/FJyAD+UdqZ6nIZZhlSj6kUHSSOs0rtPOegT7jA/cHLQzknYzwmWA11sYOMXolR8ym7Ud/eR0VIXEKUSRm9LENt7ikCXImb9ZlC5mXLjI5b24rv6LiwnbJcZByFz0DuTsl9wnAUxWWBWdfEHouwaS5eg3XUKxUdWScNN+tDZCgXeDLEfLfbiC4GhIzjCmChqrU8io+N7KG16Cs4u8ln1EYLTmHH5xwqplml8n4tqiSxAk8AAAA=",
       "srcset": {
-        "avif": "/images/_gen/infantil/infantil-02-480-4a623079.avif 480w, /images/_gen/infantil/infantil-02-800-4a623079.avif 800w, /images/_gen/infantil/infantil-02-1080-4a623079.avif 1080w",
-        "webp": "/images/_gen/infantil/infantil-02-480-4a623079.webp 480w, /images/_gen/infantil/infantil-02-800-4a623079.webp 800w, /images/_gen/infantil/infantil-02-1080-4a623079.webp 1080w",
+        "avif": "/images/_gen/cortes/social-04-480-6a7a1a0e.avif 480w, /images/_gen/cortes/social-04-800-6a7a1a0e.avif 800w, /images/_gen/cortes/social-04-960-6a7a1a0e.avif 960w",
+        "webp": "/images/_gen/cortes/social-04-480-6a7a1a0e.webp 480w, /images/_gen/cortes/social-04-800-6a7a1a0e.webp 800w, /images/_gen/cortes/social-04-960-6a7a1a0e.webp 960w",
         "png": ""
       },
-      "src": "/images/_gen/infantil/infantil-02-800-4a623079.webp"
+      "src": "/images/_gen/cortes/social-04-800-6a7a1a0e.webp"
     },
     "infantil/infantil-03": {
       "w": 1080,
@@ -215,6 +227,18 @@
         "png": ""
       },
       "src": "/images/_gen/infantil/infantil-03-800-306a7fad.webp"
+    },
+    "infantil/infantil-03b": {
+      "w": 1600,
+      "h": 2093,
+      "sig": "388661-1798311660976",
+      "blur": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAAAwBgCdASoYAB8APwFosFGrJSSisBgIAWAgCWwAtvqAqQAGt8+0YyMY6nzx4iYdGkfbvnpCZ0+JcoIoAP5UdrynM4ma/cjRUO2lsFx+TrlFO3GOt6M+QYOl7gcqeHpKgqwOplEEaOGJPoll721shhdBHKw/glJR8GLHt6UDOlPOsv19218ULasLYaMMfKyBrIVy/v/UGDleU/j7K1B9qHgvnNfjud8nyYTvbJHi9koM+nPWWsFtFGw6QhM/ymy97CIyGSJTSLEVzJyL37cizTdyHogCubWHsB3h+G4X0Cs0ff2XEu5JW97w9dBbKtdXebwPVYwkLJm0AVADOcPimZ20hiSae5wNOuAFQxZv5nvLGvV05F3VdHII4wxLnjAA",
+      "srcset": {
+        "avif": "/images/_gen/infantil/infantil-03b-480-93d2f29a.avif 480w, /images/_gen/infantil/infantil-03b-800-93d2f29a.avif 800w, /images/_gen/infantil/infantil-03b-1200-93d2f29a.avif 1200w, /images/_gen/infantil/infantil-03b-1600-93d2f29a.avif 1600w",
+        "webp": "/images/_gen/infantil/infantil-03b-480-93d2f29a.webp 480w, /images/_gen/infantil/infantil-03b-800-93d2f29a.webp 800w, /images/_gen/infantil/infantil-03b-1200-93d2f29a.webp 1200w, /images/_gen/infantil/infantil-03b-1600-93d2f29a.webp 1600w",
+        "png": ""
+      },
+      "src": "/images/_gen/infantil/infantil-03b-800-93d2f29a.webp"
     },
     "infantil/infantil-04": {
       "w": 1440,
@@ -264,6 +288,66 @@
       },
       "src": "/images/_gen/infantil/infantil-07-800-747f4f15.webp"
     },
+    "infantil/infantil-08": {
+      "w": 960,
+      "h": 1280,
+      "sig": "99298-1798312089120",
+      "blur": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAADwBQCdASoYACAAPwFwsVIrJiSiqAqpYCAJbAC32SGJZi2WZn6rnBverpz1p+/DtILTGi3wj8tp0AD+xRFOsgUrGiYtBrA79Iyc3O8eroiT39Gqyv9APm5xFV9J5OkSC4hXg8WUkBB5Epy0eh2T0UyRrX72Blvkc7s1WxN06vrFvqGWa0FCUNedt2XLXZsOAxKdLKhz9wTfczKgW9rHbbIu89TIlDLprB7jKUeuP5YlejhLpaHN8DoisLuCqGBtw4Kf8bjXOy+XdTyNIaAIhEVodJnChNZT08/apBtF3B0bPsv14Oh/PEDf6sUjIH8rp4ClXP+V5+89KBwL6rb45gYGplu71WIWHVFdQ6Qt1shhYRzcvwv6MUzSZeFirGNY4AA=",
+      "srcset": {
+        "avif": "/images/_gen/infantil/infantil-08-480-99249584.avif 480w, /images/_gen/infantil/infantil-08-800-99249584.avif 800w, /images/_gen/infantil/infantil-08-960-99249584.avif 960w",
+        "webp": "/images/_gen/infantil/infantil-08-480-99249584.webp 480w, /images/_gen/infantil/infantil-08-800-99249584.webp 800w, /images/_gen/infantil/infantil-08-960-99249584.webp 960w",
+        "png": ""
+      },
+      "src": "/images/_gen/infantil/infantil-08-800-99249584.webp"
+    },
+    "infantil/infantil-09": {
+      "w": 960,
+      "h": 1280,
+      "sig": "93782-1798312089255",
+      "blur": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAAAQBwCdASoYACAAPwF0rVArJyQisBgIAWAgCWwAt8n/54AdwLhjrq+9q8eNfTTOdl+q5s7qZaoM9y9kUdD48fTvAAD+eJLqgRpxG9E8GlbcPIJjA9IlQjJ8Y+CqU/jXD+c00CU+Oex00xBfBiQ8CpIs0ZgBn0/BaDkQAcc72/HIkO3RtXHjhQ73F9zzjZHZVqBdZ8VW1gTwTivUfBVWWPB+uHBu4t9Dw9nIMOj6UNjh/jGI90435MTtf6Zu+AZlb0qwtnhPZ5uvZTGjrnG2o3OpfEDJxSYBnXz5qCll0Mjvt1sNNZ+KxzdtqqgK59PPriGjX9tbJRptrtauSu4a9wqKPt3C+pqoVWDJF85sZzFGieR/e3kw24MZvOeKzI23MUmseHW1//ZYAA==",
+      "srcset": {
+        "avif": "/images/_gen/infantil/infantil-09-480-6ef87c13.avif 480w, /images/_gen/infantil/infantil-09-800-6ef87c13.avif 800w, /images/_gen/infantil/infantil-09-960-6ef87c13.avif 960w",
+        "webp": "/images/_gen/infantil/infantil-09-480-6ef87c13.webp 480w, /images/_gen/infantil/infantil-09-800-6ef87c13.webp 800w, /images/_gen/infantil/infantil-09-960-6ef87c13.webp 960w",
+        "png": ""
+      },
+      "src": "/images/_gen/infantil/infantil-09-800-6ef87c13.webp"
+    },
+    "infantil/infantil-10": {
+      "w": 960,
+      "h": 1280,
+      "sig": "78658-1798312089304",
+      "blur": "data:image/webp;base64,UklGRjwBAABXRUJQVlA4IDABAACQBgCdASoYACAAPwFqsFGrJSSisBgIAWAgCWwAnTKEgNpJkjfME9Skh1v2WmK6jt3rzqRoK+Mm6JRzdkH4AP14NxOUar+ojTYHrZWBGvJNoKR2XXhM2SEzcYPtyjTy/iook1iQtUnbSjIUPdo6ENfZ4xEp03gIV0w0abHAdqs7DtSl77m/cq2dEG168PJiZ6/QvMhjAnd3Wpw3mIkrJDSZBc/QQPQ2fXVg8gz1Xh+GJryhzRVjpFLiHwDAje0/R0xNmOBWM08569YnTYAYIxO7MNvz5RXQ6SttAPHfUhD0nxnmok5jp0W6suQZBjc0hmWEDGyFhvrdTFvxsOdV6Ky/3KSHbfPVT+gsXKPi0nyh20Qx1uEg1Ih12dJjWpHa1RyY9qboAvRM9n74xXcMAAAA",
+      "srcset": {
+        "avif": "/images/_gen/infantil/infantil-10-480-bebaab6f.avif 480w, /images/_gen/infantil/infantil-10-800-bebaab6f.avif 800w, /images/_gen/infantil/infantil-10-960-bebaab6f.avif 960w",
+        "webp": "/images/_gen/infantil/infantil-10-480-bebaab6f.webp 480w, /images/_gen/infantil/infantil-10-800-bebaab6f.webp 800w, /images/_gen/infantil/infantil-10-960-bebaab6f.webp 960w",
+        "png": ""
+      },
+      "src": "/images/_gen/infantil/infantil-10-800-bebaab6f.webp"
+    },
+    "infantil/infantil-11": {
+      "w": 654,
+      "h": 1059,
+      "sig": "100470-1798312124529",
+      "blur": "data:image/webp;base64,UklGRpYBAABXRUJQVlA4IIoBAACwCACdASoYACcAPwForU+rJaQiKqwBYCAJbACdM0Xk7K9z0bF1bAZbzBPTBtDBUDz8TgAHQuCH4Is9SCgHTZ7bqQXYgFm7sEbqL6fwV5AA8gh3SJpsdamsIhzX0U/hCIWDQtmKG3A8vEPUEZtwkpzegJbGpZg9D+/gTPMMr+Gy5fNFWu43Du7X36boFQp8rkCNeQFgvMxTH8K/Dv/ofNIG/BNPf93NT+q42unaOtcxyqZrP02A9AUtSS3muxjD7tSyjaWNxn+GwUx3Q74fQa3/OLm2LjdBv4D1xmDklM43ChPZSstUJZ3B7n7o0Kg2EucZ1ntH0/2rMVqLSyq2NHvc24w0skY0PyPHdfRRELeW7k7OCYvzE3eU86X/MoqMCOS+dwCaIhMHtLIbQyYrL4FiUdUVBpb9enF0oiGPoK8ddMkmPT+T5SxPNy3Hq0m86/q+679/73BoLuIdI4xQ15xWjB5IEAipQh7IoPkI3kUmhXxfJwgJtfsDswA02jmHUq/+CJ3DxAzStjQA",
+      "srcset": {
+        "avif": "/images/_gen/infantil/infantil-11-480-142ab18c.avif 480w, /images/_gen/infantil/infantil-11-654-142ab18c.avif 654w",
+        "webp": "/images/_gen/infantil/infantil-11-480-142ab18c.webp 480w, /images/_gen/infantil/infantil-11-654-142ab18c.webp 654w",
+        "png": ""
+      },
+      "src": "/images/_gen/infantil/infantil-11-654-142ab18c.webp"
+    },
+    "infantil/infantil-12": {
+      "w": 856,
+      "h": 1280,
+      "sig": "193653-1798312089435",
+      "blur": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAAAQBwCdASoYACQAPwFsrVArJaQiqqwBYCAJbACxH2liymr0VLfdw8eiuHG7kky7QNqfUsuEeQutTDEpCYVWXUjCAAD33B/iqplUgdOT0AGByvunFbOaDyGNUl4GhBTFW6BT9DKhxvxw7P77pScrPSvJEGR8giCcnjGRV0pqVzAmdmaoYgTuTuRsUSDJxPgiQhkXv1+Mdna6dVHl0jSuhUP10dfAwwI6OJsFlldTqsN6QMk2lpYG6Sg1743Pg69SLOk+nVJPqpjnqQH68eIwqvGbMFWtRSLejjrKwSDP3JP5FnReDtranot6i/7d0qtcCp+Fa13121Yg90tUkGFE3gzdi5u41L8LxtQLMHwl56Z+u8yE8WJxZ+cTt6S9s6yZgse2EwbAA9TbjuWvbgIV9Qk63sm4akOhc9C6JQAA",
+      "srcset": {
+        "avif": "/images/_gen/infantil/infantil-12-480-8cd1b3af.avif 480w, /images/_gen/infantil/infantil-12-800-8cd1b3af.avif 800w, /images/_gen/infantil/infantil-12-856-8cd1b3af.avif 856w",
+        "webp": "/images/_gen/infantil/infantil-12-480-8cd1b3af.webp 480w, /images/_gen/infantil/infantil-12-800-8cd1b3af.webp 800w, /images/_gen/infantil/infantil-12-856-8cd1b3af.webp 856w",
+        "png": ""
+      },
+      "src": "/images/_gen/infantil/infantil-12-800-8cd1b3af.webp"
+    },
     "equipe/george": {
       "w": 913,
       "h": 1280,
@@ -311,6 +395,42 @@
         "png": ""
       },
       "src": "/images/_gen/eventos/certificado-02-800-36ecf624.webp"
+    },
+    "eventos/certificado-03": {
+      "w": 770,
+      "h": 1200,
+      "sig": "121836-1798313035771",
+      "blur": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAABwBgCdASoYACYAPwF2tlQrJyUjJWmZYCAJZACdM5ODRrDb090iNwDc60B+L9Si1ghxefGRqvDYhYOzXoAA/pLY7S7T+wXPJg7erJmyKaDDRNALtdYiODKtfYJBIY+vRImn2Lk7GJcvAU/nm75HzGABbE3c3puCMuj8RlYrf1LFjyd+LkqeV9MiM2n4nbBS2LZUv8VTboOQOHlKdLM+ji6laSRBVPxTxqLB8N88gp07hWJIxtNIwcV3hlNSkNS9HFdcvcWd8wM2xZapAyyturR1li4Ujbz/MGcqqjnIKRktsPC5AbEBna0RvYQ3wWjOhxROozIB7UenswwelxZtehhPqaPWstE4eFHQ++Eu782mF1G3kAA=",
+      "srcset": {
+        "avif": "/images/_gen/eventos/certificado-03-480-18b6572f.avif 480w, /images/_gen/eventos/certificado-03-770-18b6572f.avif 770w",
+        "webp": "/images/_gen/eventos/certificado-03-480-18b6572f.webp 480w, /images/_gen/eventos/certificado-03-770-18b6572f.webp 770w",
+        "png": ""
+      },
+      "src": "/images/_gen/eventos/certificado-03-770-18b6572f.webp"
+    },
+    "eventos/certificado-04": {
+      "w": 960,
+      "h": 1280,
+      "sig": "153803-1798313012362",
+      "blur": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAwBgCdASoYACAAPwFqrE6rJiQiMAgBYCAJbACdMySiDHvb4tkvgUkhlRRHsJtnMRAPaTZUREW0c8i4ANPKCLDSIOFDcfoE2+mj8YkCodaCw6VDWq3gS3c0QlHuVIgJ4/sUxs1veBLZi6u4buNtxLr09LvvWQAz27Ds8Hy8QiTKqscap/GtFv6sH8PKjagoDVHZ9KnxeVt6a7bkCmKjh0zZEG5ZuMh1rfSjVRMMxoRdrHTTEY4a2KfF835bHM/BmRlEaKjDfDQQ72XF8RDNcT0rZPUfIPUQsbgHI3bGT/iRuMO9XVIWSc+x/FukYxAUagEKX8i78sfgAA==",
+      "srcset": {
+        "avif": "/images/_gen/eventos/certificado-04-480-fdbb9809.avif 480w, /images/_gen/eventos/certificado-04-800-fdbb9809.avif 800w, /images/_gen/eventos/certificado-04-960-fdbb9809.avif 960w",
+        "webp": "/images/_gen/eventos/certificado-04-480-fdbb9809.webp 480w, /images/_gen/eventos/certificado-04-800-fdbb9809.webp 800w, /images/_gen/eventos/certificado-04-960-fdbb9809.webp 960w",
+        "png": ""
+      },
+      "src": "/images/_gen/eventos/certificado-04-800-fdbb9809.webp"
+    },
+    "eventos/certificado-05": {
+      "w": 960,
+      "h": 1280,
+      "sig": "89674-1798313012177",
+      "blur": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAACwBQCdASoYACAAPwFwrk+rJqQiKA1RYCAJZACdAEReRhOtSBz+44Djqw7/2bTM9lFcLKSsKHgA/t7oj5oryeWTD70ATHjIvf1vQCLZN8lIlgZ7FEF9LgVMYxL2e6AsCKYarR6FADSJ2YFCrj7i21fK/E74zFChFW5VN068H/+L7KMzXsr+Rzzw37cbUPCLc6102W8EXiLaqWTP5LpTi9bQcNrLiG0OCH3RHjeeANv/xUD138D4YKzchDQYM9i1uATGEqCEAi4WQxO601scsFgT8M7Np0h4DKFcwgUchUVSjhTMmF0j/wuoAAA=",
+      "srcset": {
+        "avif": "/images/_gen/eventos/certificado-05-480-392919bd.avif 480w, /images/_gen/eventos/certificado-05-800-392919bd.avif 800w, /images/_gen/eventos/certificado-05-960-392919bd.avif 960w",
+        "webp": "/images/_gen/eventos/certificado-05-480-392919bd.webp 480w, /images/_gen/eventos/certificado-05-800-392919bd.webp 800w, /images/_gen/eventos/certificado-05-960-392919bd.webp 960w",
+        "png": ""
+      },
+      "src": "/images/_gen/eventos/certificado-05-800-392919bd.webp"
     },
     "eventos/evento-01": {
       "w": 929,

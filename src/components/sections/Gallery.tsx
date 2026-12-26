@@ -39,7 +39,7 @@ function buildItems(): GalleryItem[] {
       alt:
         captions[key]?.alt ??
         `${category === 'infantil' ? 'Corte infantil' : `Corte ${label.toLowerCase()}`} feito na ${site.name}`,
-      caption: captions[key]?.caption ?? label,
+      caption: '', // só a foto, sem legenda (pedido do cliente)
     }
   })
 }
@@ -118,7 +118,9 @@ export function Gallery() {
             {shown.map((item) => (
               <m.li
                 key={item.key}
-                initial={{ opacity: 0, scale: 0.92 }}
+                // aparece na hora: a animação de entrada às vezes não começava e as fotos do
+                // "Mostrar mais" ficavam invisíveis
+                initial={false}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.92 }}
                 transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
@@ -138,10 +140,7 @@ export function Gallery() {
                     imgClassName="transition-transform duration-700 ease-[var(--ease-expo)] group-hover:scale-110"
                   />
                   <span className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/0 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-100" />
-                  <span className="absolute inset-x-3 bottom-3 flex items-center justify-between">
-                    <span className="min-w-0 rounded-full bg-ink/80 px-2.5 py-1 text-[10px] font-bold uppercase leading-tight tracking-wide text-brand fx:bg-ink/70 fx:backdrop-blur sm:px-3 sm:text-[11px] sm:tracking-widest">
-                      {item.caption}
-                    </span>
+                  <span className="absolute inset-x-3 bottom-3 flex items-center justify-end">
                     <span className="hidden size-9 shrink-0 translate-y-2 sm:grid place-items-center rounded-full bg-brand text-ink opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
                       <Maximize2 className="size-4" aria-hidden="true" />
                     </span>
